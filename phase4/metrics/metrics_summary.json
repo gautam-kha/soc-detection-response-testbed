@@ -1,0 +1,115 @@
+{
+  "ground_truth": {
+    "positive_events": 90,
+    "negative_controls": 30,
+    "lateral_response_events": 30
+  },
+  "coverage": {
+    "zeek": {
+      "detected": 90,
+      "expected": 90,
+      "percent": 100.0,
+      "wilson_95_low_percent": 95.91,
+      "wilson_95_high_percent": 100.0
+    },
+    "suricata": {
+      "detected": 90,
+      "expected": 90,
+      "percent": 100.0,
+      "wilson_95_low_percent": 95.91,
+      "wilson_95_high_percent": 100.0
+    },
+    "wazuh": {
+      "detected": 90,
+      "expected": 90,
+      "percent": 100.0,
+      "wilson_95_low_percent": 95.91,
+      "wilson_95_high_percent": 100.0
+    },
+    "shuffle": {
+      "detected": 90,
+      "expected": 90,
+      "percent": 100.0,
+      "wilson_95_low_percent": 95.91,
+      "wilson_95_high_percent": 100.0
+    },
+    "response_add": {
+      "detected": 30,
+      "expected": 30,
+      "percent": 100.0,
+      "wilson_95_low_percent": 88.65,
+      "wilson_95_high_percent": 100.0
+    },
+    "response_remove": {
+      "detected": 30,
+      "expected": 30,
+      "percent": 100.0,
+      "wilson_95_low_percent": 88.65,
+      "wilson_95_high_percent": 100.0
+    }
+  },
+  "latency_from_dispatch": {
+    "zeek": {
+      "count": 90,
+      "median_seconds": 0.003,
+      "p95_seconds": 0.005,
+      "max_seconds": 0.007
+    },
+    "suricata": {
+      "count": 90,
+      "median_seconds": 0.007,
+      "p95_seconds": 0.009,
+      "max_seconds": 0.014
+    },
+    "wazuh": {
+      "count": 90,
+      "median_seconds": 0.962,
+      "p95_seconds": 1.855,
+      "max_seconds": 1.98
+    },
+    "shuffle": {
+      "count": 90,
+      "median_seconds": 25.075,
+      "p95_seconds": 54.525,
+      "max_seconds": 58.379
+    },
+    "response_add": {
+      "count": 30,
+      "median_seconds": 321.263,
+      "p95_seconds": 372.889,
+      "max_seconds": 378.622
+    },
+    "response_remove": {
+      "count": 30,
+      "median_seconds": 324.281,
+      "p95_seconds": 375.906,
+      "max_seconds": 381.64
+    }
+  },
+  "negative_controls": {
+    "suricata": {
+      "false_positives": 0,
+      "controls": 30,
+      "false_positive_percent": 0.0,
+      "wilson_95_upper_percent": 11.35
+    },
+    "wazuh": {
+      "false_positives": 0,
+      "controls": 30,
+      "false_positive_percent": 0.0,
+      "wilson_95_upper_percent": 11.35
+    },
+    "shuffle": {
+      "false_positives": 0,
+      "controls": 30,
+      "false_positive_percent": 0.0,
+      "wilson_95_upper_percent": 11.35
+    },
+    "response_add": {
+      "false_positives": 0,
+      "controls": 30,
+      "false_positive_percent": 0.0,
+      "wilson_95_upper_percent": 11.35
+    }
+  }
+}

@@ -1,0 +1,12 @@
+plan:
+  name: airgap-dind-multihost
+  hosts: { entry: host-user, pivot: host-appsrv, target: host-db }
+  stages:
+    - {stage: initial_access,              attck: [T1566.001, T1190], host: host-user}
+    - {stage: execution_persistence,       attck: [T1059.003, T1053.005], host: host-user}
+    - {stage: privilege_escalation,        attck: [T1003.001, T1078], host: host-user}
+    - {stage: defense_evasion_cred_access, attck: [T1070.001, T1552.001], host: host-user}
+    - {stage: discovery_lateral_movement,  attck: [T1046, T1021.002], host: host-appsrv}
+    - {stage: collection,                  attck: [T1005, T1074.001], host: host-appsrv}
+    - {stage: exfiltration_impact,         attck: [T1041, T1486], host: host-db}
+  run: { repetitions: 30, inter_stage_delay_s: 5, record_wallclock: true }

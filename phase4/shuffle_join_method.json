@@ -1,0 +1,6 @@
+{
+  "method": "ordered_one_to_one_within_final_run_window",
+  "rationale": "The workflow stored timing/status but not webhook event IDs; the final run produced exactly 90 Wazuh positive alerts and 90 finished webhook executions in the same isolated window.",
+  "wazuh_rows": 90,
+  "shuffle_rows": 90
+}

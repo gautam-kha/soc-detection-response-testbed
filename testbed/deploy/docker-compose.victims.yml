@@ -1,0 +1,43 @@
+# Victim hosts + adversary emulation + network sensor, layered ON the official
+# Wazuh single-node stack. They join the SOC network so wazuh-agents can reach
+# 'wazuh.manager' and Suricata can see traffic. Brought up AFTER deploy/setup_soc.sh.
+#
+#   SOC_NETWORK=$(cat deploy/.soc_network) docker compose -f deploy/docker-compose.victims.yml up -d
+#
+
+networks:
+  soc:
+    external: true
+    name: ${SOC_NETWORK:-single-node_default}     # the official stack's network
+
+volumes: { suricata_logs: {} }
+
+services:
+  # segmented victim zones (one container each; same SOC net so agents reach manager)
+  host-user:
+    image: ubuntu:22.04
+    hostname: host-user
+    networks: [soc]
+    command: ["sleep","infinity"]
+  host-appsrv:
+    image: ubuntu:22.04
+    hostname: host-appsrv
+    networks: [soc]
+    command: ["sleep","infinity"]
+  host-db:
+    image: ubuntu:22.04
+    hostname: host-db
+    networks: [soc]
+    command: ["sleep","infinity"]
+
+  # network detection (sees container traffic on the SOC bridge)
+  suricata:
+    image: jasonish/suricata:latest
+    network_mode: host
+    volumes: ["suricata_logs:/var/log/suricata"]
+
+  # adversary emulation control plane
+  caldera:
+    image: ghcr.io/mitre/caldera:latest
+    networks: [soc]
+    ports: ["8888:8888"]

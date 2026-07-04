@@ -1,0 +1,11 @@
+{
+  "ground_truth_rows": 120,
+  "ground_truth_unique": 120,
+  "positive_events": 90,
+  "controls": 30,
+  "wazuh_positive_unique": 90,
+  "shuffle_finished": 90,
+  "response_validation_accepted": 90,
+  "response_add_success": 90,
+  "response_remove_success": 90
+}
