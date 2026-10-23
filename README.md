@@ -38,7 +38,7 @@ SHA256SUMS.txt  Integrity manifest of the original evidence files
 | Table 6 runs 3-4 (live agents, multi-VM ingestion) | `testbed/` multi-host kit (`testbed/README_multihost.md`) |
 | Table 6 run 5 (six-VM pipeline, 0/30 false alarms; complete logs) | `phase4/logs/`, `phase4/ground_truth.jsonl`, `phase4/shuffle_executions.jsonl`, `phase4/metrics/` |
 | Reversible-response check | `phase4/logs/response-validation-invocations.jsonl`, `phase4/methodology/13_validate_reversible_response.py` |
-| Detection rules | `phase4/methodology/iciss-phase4.rules` (Suricata), `phase4/methodology/iciss-phase4-rules.xml` (Wazuh) |
+| Detection rules | `phase4/methodology/phase4.rules` (Suricata), `phase4/methodology/phase4-rules.xml` (Wazuh) |
 
 ## Reproducing
 
