@@ -1,4 +1,4 @@
-# ICISS Phase 4 Full-Stack Validation
+# Phase 4 Full-Stack Validation
 
 This package drives the six-VM Phase 4 experiment:
 
@@ -38,4 +38,3 @@ then the hub and peers are configured using the emitted public keys.
 The Shuffle administrator account and workflow are created only after Shuffle
 CE reports healthy. Do not put Shuffle credentials, webhook tokens, SSH keys,
 or the response-controller token in the paper or evidence archive.
-
