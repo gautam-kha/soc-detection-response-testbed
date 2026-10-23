@@ -1,0 +1,3 @@
+alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"Phase4 benign authentication-failure marker"; flow:established,to_server; http.uri; content:"/phase4/auth_failure"; sid:9400001; rev:1;)
+alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"Phase4 benign lateral-movement marker"; flow:established,to_server; http.uri; content:"/phase4/lateral_marker"; sid:9400002; rev:1;)
+alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"Phase4 benign protected-data access marker"; flow:established,to_server; http.uri; content:"/phase4/data_access"; sid:9400003; rev:1;)

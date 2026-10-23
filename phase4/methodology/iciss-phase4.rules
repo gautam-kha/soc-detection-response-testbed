@@ -1,4 +1,0 @@
-alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"ICISS P4 benign authentication-failure marker"; flow:established,to_server; http.uri; content:"/iciss/auth_failure"; sid:9400001; rev:1;)
-alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"ICISS P4 benign lateral-movement marker"; flow:established,to_server; http.uri; content:"/iciss/lateral_marker"; sid:9400002; rev:1;)
-alert http 10.200.0.0/24 any -> 10.200.0.0/24 5001 (msg:"ICISS P4 benign protected-data access marker"; flow:established,to_server; http.uri; content:"/iciss/data_access"; sid:9400003; rev:1;)
-
