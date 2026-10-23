@@ -8,26 +8,23 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-
 def now() -> str:
     return datetime.now(timezone.utc).isoformat()
 
-
 def read_token(path: Path) -> str:
     for line in path.read_text(encoding="utf-8").splitlines():
-        if line.startswith("ICISS_RESPONSE_TOKEN="):
+        if line.startswith("PHASE4_RESPONSE_TOKEN="):
             return line.split("=", 1)[1].strip()
-    raise RuntimeError(f"ICISS_RESPONSE_TOKEN not found in {path}")
-
+    raise RuntimeError(f"PHASE4_RESPONSE_TOKEN not found in {path}")
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--ground-truth", type=Path, required=True)
-    parser.add_argument("--token-file", type=Path, default=Path("/etc/iciss-phase4/response.env"))
+    parser.add_argument("--token-file", type=Path, default=Path("/etc/phase4/response.env"))
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("/var/log/iciss-phase4/response_validation_invocations.jsonl"),
+        default=Path("/var/log/phase4/response_validation_invocations.jsonl"),
     )
     parser.add_argument("--duration", type=int, default=3)
     parser.add_argument("--interval", type=float, default=0.05)
@@ -54,7 +51,7 @@ def main() -> None:
                 "http://127.0.0.1:9080/respond",
                 data=payload,
                 method="POST",
-                headers={"Content-Type": "application/json", "X-ICISS-Token": token},
+                headers={"Content-Type": "application/json", "X-Phase4-Token": token},
             )
             record = {
                 "timestamp": now(),
@@ -74,7 +71,6 @@ def main() -> None:
             time.sleep(args.interval)
 
     print(json.dumps({"attempted": len(positives), "accepted": accepted, "output": str(args.output)}))
-
 
 if __name__ == "__main__":
     main()

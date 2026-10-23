@@ -10,10 +10,8 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-
 EVENT = re.compile(r"p4-(?:auth_failure|lateral_marker|data_access|control)-\d{3}-[0-9a-f]{10}")
 POSITIVE_RULES = {"110301", "110302", "110303"}
-
 
 def read_jsonl(path: Path) -> list[dict]:
     rows: list[dict] = []
@@ -26,17 +24,14 @@ def read_jsonl(path: Path) -> list[dict]:
             rows.append(value)
     return rows
 
-
 def event_id(value: object) -> str | None:
     match = EVENT.search(json.dumps(value, sort_keys=True, default=str))
     return match.group(0) if match else None
-
 
 def iso_epoch(value: int | float | None) -> str | None:
     if value is None:
         return None
     return datetime.fromtimestamp(float(value), tz=timezone.utc).isoformat()
-
 
 def sha256(path: Path) -> str:
     digest = hashlib.sha256()
@@ -44,7 +39,6 @@ def sha256(path: Path) -> str:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(block)
     return digest.hexdigest()
-
 
 def main() -> None:
     parser = argparse.ArgumentParser()
@@ -181,7 +175,7 @@ def main() -> None:
 
     coverage = metrics["coverage"]
     controls = metrics["negative_controls"]
-    report = f"""# ICISS Phase 4 Completion Report
+    report = f"""# Phase 4 Completion Report
 
 Final run ID: `phase4-20260628T221033Z`
 
@@ -207,14 +201,14 @@ The six VMs were still present when this archive was finalized. Deletion require
 
     bundle_lines = []
     for path in sorted((raw / "node_bundles").glob("*.tar.gz")):
-        bundle_lines.append(f"{sha256(path)}  {path.name}")
+        bundle_lines.append(f"{sha256(path)} {path.name}")
     (reports / "bundle_checksums.sha256").write_text("\n".join(bundle_lines) + "\n", encoding="utf-8")
 
     secret_patterns = {
         "ssh_private_key": re.compile(r"BEGIN (?:OPENSSH|RSA|EC|DSA) PRIVATE KEY"),
         "shuffle_webhook_token": re.compile(r"webhook_[0-9a-f-]{36}", re.I),
-        "response_header": re.compile(r"X-ICISS-Token\s*:\s*[0-9a-f]{32,}", re.I),
-        "response_env": re.compile(r"ICISS_RESPONSE_TOKEN\s*=\s*[0-9a-f]{32,}", re.I),
+        "response_header": re.compile(r"X-Phase4-Token\s*:\s*[0-9a-f]{32,}", re.I),
+        "response_env": re.compile(r"PHASE4_RESPONSE_TOKEN\s*=\s*[0-9a-f]{32,}", re.I),
         "unredacted_hook_url": re.compile(r"<hook_url>https?://[^<]+", re.I),
     }
     findings = []
@@ -236,14 +230,13 @@ The six VMs were still present when this archive was finalized. Deletion require
     manifest_path = archive / "SHA256SUMS.txt"
     for path in sorted(archive.rglob("*")):
         if path.is_file() and path != manifest_path:
-            manifest_lines.append(f"{sha256(path)}  {path.relative_to(archive).as_posix()}")
+            manifest_lines.append(f"{sha256(path)} {path.relative_to(archive).as_posix()}")
     manifest_path.write_text("\n".join(manifest_lines) + "\n", encoding="utf-8")
 
     zip_path = Path(shutil.make_archive(str(archive), "zip", root_dir=archive.parent, base_dir=archive.name))
     zip_hash = sha256(zip_path)
-    (archive.parent / f"{archive.name}.zip.sha256").write_text(f"{zip_hash}  {zip_path.name}\n", encoding="utf-8")
+    (archive.parent / f"{archive.name}.zip.sha256").write_text(f"{zip_hash} {zip_path.name}\n", encoding="utf-8")
     print(json.dumps({"validation": validation, "zip": str(zip_path), "zip_sha256": zip_hash}, indent=2))
-
 
 if __name__ == "__main__":
     main()

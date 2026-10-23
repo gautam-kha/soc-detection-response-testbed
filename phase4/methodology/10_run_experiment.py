@@ -17,22 +17,19 @@ TARGETS = {
     "control": "10.200.0.3",
 }
 PATHS = {
-    "auth_failure": "/iciss/auth_failure",
-    "lateral_marker": "/iciss/lateral_marker",
-    "data_access": "/iciss/data_access",
+    "auth_failure": "/phase4/auth_failure",
+    "lateral_marker": "/phase4/lateral_marker",
+    "data_access": "/phase4/data_access",
     "control": "/health",
 }
 
-
 def now() -> str:
     return datetime.now(timezone.utc).isoformat()
-
 
 def append(path: Path, record: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as handle:
         handle.write(json.dumps(record, sort_keys=True) + "\n")
-
 
 def run_event(output: Path, run_id: str, scenario: str, sequence: int) -> None:
     event_id = f"p4-{scenario}-{sequence:03d}-{uuid4().hex[:10]}"
@@ -60,11 +57,10 @@ def run_event(output: Path, run_id: str, scenario: str, sequence: int) -> None:
         record["error"] = str(exc)
     append(output, record)
 
-
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repetitions", type=int, default=30)
-    parser.add_argument("--output", type=Path, default=Path("/var/log/iciss-phase4/ground_truth.jsonl"))
+    parser.add_argument("--output", type=Path, default=Path("/var/log/phase4/ground_truth.jsonl"))
     parser.add_argument("--interval", type=float, default=0.35)
     parser.add_argument("--lateral-interval", type=float, default=4.0)
     args = parser.parse_args()
@@ -80,7 +76,5 @@ def main() -> None:
 
     print(json.dumps({"run_id": run_id, "events": args.repetitions * 4, "output": str(args.output)}))
 
-
 if __name__ == "__main__":
     main()
-
