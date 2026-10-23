@@ -1,44 +1,44 @@
-# Multi-Host Validation Kit — v3 (FIM-based, definitive)
+# Multi-host testbed kit
 
-Produces the real, multi-host measured result for the paper (detection coverage,
-MTTD, MTTR, alert volume — baseline vs proposed, with 95% CIs). Built on the
-official Wazuh single-node stack, with victim hosts + Caldera + Suricata on top.
+This kit deploys the open-source detection and response testbed used for the
+multi-host runs in the paper (Table 5). It needs no cloud service and runs on a
+single self-hosted Linux machine with Docker.
 
-**This v3 is the version to use.** It detects with **File Integrity Monitoring
-(FIM)** — which works inside containers — instead of auditd (which does not).
-File-touching techniques are caught; purely network / living-off-the-land ones are
-honestly missed, so the proposed coverage comes out around 50–60% with named gaps.
+## Components
 
-## Run it (on an 8–16 GB Ubuntu 22.04 + Docker VM)
+- Wazuh single-node stack (indexer, manager, dashboard) as the SIEM and
+  endpoint monitoring platform.
+- Three victim hosts (user, application server, data server) running the Wazuh
+  agent with file integrity monitoring on the sandbox directory `/tmp/atk`.
+- Suricata as the network intrusion detection sensor.
+
+## Emulation
+
+`emulation/attack_emulation_plan.yml` lists seven stages and their ATT&CK
+techniques. `emulation/techniques.py` gives one benign Linux command per
+technique. Each command works only inside `/tmp/atk` and produces file, process
+or socket activity of the same kind as the technique.
+
+## Running
+
+Requirements: Ubuntu 22.04, Docker, 8–16 GB RAM.
+
 ```bash
-sudo sysctl -w vm.max_map_count=262144     # required, or the indexer won't start
-cd multihost_kit_v3
-export WAZUH_PASS='SecretPassword'         # official single-node default
+sudo sysctl -w vm.max_map_count=262144   # needed by the Wazuh indexer
+export WAZUH_PASS='<indexer password>'
 chmod +x run_all.sh deploy/*.sh
-./run_all.sh 10                            # 10 reps is enough and fast
+./run_all.sh 10                          # number of repetitions
 ```
-Result: `collect/table_measured.md`.
 
-## IMPORTANT — do these
-1. **While it runs**, open `https://<VM_IP>` (admin / WAZUH_PASS) → **Agents**: you
-   should see **3 active agents**. If 0, the proposed numbers will be 0.
-2. **Download `collect/table_measured.md` BEFORE you delete the VM** — deleting the
-   VM erases everything on it (agents, dashboard, results).
+`deploy/` starts the stack and the agents, `emulation/run_emulation.py` runs
+the plan, and `collect/aggregate_ci.py` writes the results table with 95%
+Wilson intervals to `collect/table_measured.md`.
 
-## How detection works (so the numbers make sense)
-- **Baseline** = no endpoint agents; only Suricata network signatures → catches almost nothing.
-- **Proposed** = wazuh-agents with **FIM** watching `/tmp/atk` → catches techniques that
-  create/modify/rename files; misses network-only techniques (T1046, T1041, T1059…).
+Check that three agents are active in the Wazuh dashboard before the run starts.
 
-## Troubleshooting
-- **Indexer won't start** → run the `vm.max_map_count` line first.
-- **401 from indexer** → wrong `WAZUH_PASS` (default `SecretPassword`).
-- **Proposed coverage 0% but 3 agents active** → send me a few result lines; FIM/query
-  matching may need a small tweak.
+## Teardown
 
-## Teardown (after downloading results)
 ```bash
 docker compose -f deploy/docker-compose.victims.yml down -v
 cd deploy/wazuh-docker/single-node && docker compose down -v
 ```
-Then delete the VM in the the cloud provider dashboard.
