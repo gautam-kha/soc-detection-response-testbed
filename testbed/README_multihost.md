@@ -1,7 +1,7 @@
 # Multi-host testbed kit
 
 This kit deploys the open-source detection and response testbed used for the
-multi-host runs in the paper (Table 5). It needs no cloud service and runs on a
+multi-host runs in the paper (Table 6). It needs no cloud service and runs on a
 single self-hosted Linux machine with Docker.
 
 ## Components
