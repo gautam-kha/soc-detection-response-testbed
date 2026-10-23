@@ -1,4 +1,4 @@
-# Reproducibility Artifact â€” Air-Gap-Preserving Zero-Trust Defence-in-Depth Framework
+# Reproducibility Artifact - Air-Gap-Preserving Zero-Trust Defence-in-Depth Framework
 
 Anonymised reproducibility package for the paper *"Beyond the Perimeter: An Air-Gap-Preserving
 Zero-Trust Defence-in-Depth Framework for High-Assurance and Regulated Enterprises in Defence,
@@ -29,10 +29,10 @@ SHA256SUMS.txt  Integrity manifest for every file above
 | Paper element | Reproduce from |
 |---|---|
 | Sec. 6 estate model and risk metric, Eq. (1) | `model/estate_model.py` |
-| Table 4 and Fig. 2 (schedule comparison: exact optimum, prerequisite-aware greedy, density greedy, gain-only, cost-only, roadmap order, 2,000 random schedules) | `model/schedule_compare.py` â†’ `model/schedule_results.json` |
+| Table 4 and Fig. 2 (schedule comparison: exact optimum, prerequisite-aware greedy, density greedy, gain-only, cost-only, roadmap order, 2,000 random schedules) | `model/schedule_compare.py` -> `model/schedule_results.json` |
 | Sec. 7.1 reach figures (data store, enclave data) | `model/estate_model.py` (run as a script) |
 | Table 3 emulated ATT&CK techniques | `testbed/emulation/techniques.py`, `testbed/emulation/attack_emulation_plan.yml` |
-| Table 5 runs 1â€“2 (single-host, multi-zone) | `testbed/` generators and emulation plan |
+| Table 5 runs 1-2 (single-host, multi-zone) | `testbed/` generators and emulation plan |
 | Table 5 run 4 (multi-VM ingestion) | `phase4/logs/wazuh-alerts.jsonl`, `phase4/ground_truth.jsonl`, `phase4/metrics/metrics_summary.json` |
 | Table 5 run 5 (six-VM pipeline, 0/30 false alarms) | `phase4/logs/`, `phase4/shuffle_executions.jsonl`, `phase4/metrics/phase4_results_table.md` |
 | Reversible-response check | `phase4/logs/response-validation-invocations.jsonl`, `phase4/methodology/13_validate_reversible_response.py` |
@@ -56,5 +56,3 @@ run measures pipeline integrity and false-alarm discipline. The single-host run 
 ## License
 
 Released for peer review under the MIT License (see `LICENSE`).
-
-
