@@ -2,7 +2,8 @@
 Same estate model, budget B=4.0 per phase, K=7 phases, 12,000 live-edge samples (seed 7).
 Methods: exact optimum (dynamic programming), prerequisite-aware density greedy (proposed),
 plain density greedy, gain-only greedy, cost-only greedy, roadmap priority order (first-fit),
-and 2,000 random feasible schedules. Objective: area under the cumulative-gain curve."""
+and 2,000 random feasible schedules. Objective: area under the cumulative-gain curve.
+Every phase, including the last, must respect the per-phase budget B."""
 import sys, json, random
 import numpy as np
 from functools import lru_cache
@@ -17,9 +18,9 @@ def _rf(fs): return M.risk_fast(list(fs),TH,N)[0]
 def g(S): return R0-_rf(frozenset(S))
 
 def finish(S, curve):
-    for x in ALL:
-        if x not in S and REQ[x]<=S: S.add(x)
-    curve[-1]=g(S); return curve
+    # Every phase, including the last, respects the budget B. Controls that do not
+    # fit within K phases stay undeployed (this happens only for some baselines).
+    return curve
 
 def run_single(pick):
     S=set(); curve=[]; phases=[]
@@ -79,10 +80,11 @@ def adds(S):
 @lru_cache(maxsize=None)
 def best(k,S):
     if k==K-1:
-        T=set(S)
-        for x in ALL:
-            if x not in T and REQ[x]<=T: T.add(x)
-        return g(T),(tuple(sorted(T-set(S))),)
+        bv=-1; bA=None
+        for A in adds(S):
+            v=g(S|A)
+            if v>bv: bv=v; bA=A
+        return bv,(tuple(sorted(bA)),)
     bv=-1; bp=None
     for A in adds(S):
         T=frozenset(S|A); v,p=best(k+1,T); v+=g(T)

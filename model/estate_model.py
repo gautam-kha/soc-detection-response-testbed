@@ -5,11 +5,11 @@ leased-line defence-in-depth estate.
 Risk metric = value-weighted attacker reachability (blast-radius) under an
 Independent-Cascade (IC) propagation model, evaluated with common random
 numbers (fixed live-edge samples) so that the security-gain function
-g(S) = R(emptyset) - R(S) is monotone non-decreasing and submodular by the
-live-edge argument of Kempe, Kleinberg & Tardos (2003).
+g(S) = R(emptyset) - R(S) is monotone non-decreasing. Enabling controls
+(SIEM, XDR, SOAR) have no standalone gain, so g is not submodular
+(paper Sec. 6.3); the prerequisite-aware scheduler handles this.
 """
 import numpy as np
-import networkx as nx
 from itertools import combinations
 
 RNG = np.random.default_rng(20260619)
@@ -27,7 +27,7 @@ NODES = {
     "APPSRV":      3.0,
     "DBSRV":      40.0,    # regulated/research data store (crown jewel)
     "BACKUP":     25.0,
-    "XFER":        2.0,    # controlled cross-domain transfer guard (only bridge)
+    "XFER":        2.0,    # governed transfer point (only bridge)
     "ENCLAVE":    30.0,    # air-gapped mission-critical network
     "ENCDATA":   100.0,    # mission-critical data (highest value)
 }
@@ -65,7 +65,8 @@ EDGES = {
 #    Each control: per-edge multiplicative risk reduction on its coverage set,
 #    a disruption weight (operational impact of deploying on a live estate),
 #    and a phase-eligibility (some controls require prior telemetry).
-#    eff values grounded in published detection/block efficacy (see params.py).
+#    eff values are illustrative settings (params.py lists the public figures
+#    consulted when choosing them).
 # ---------------------------------------------------------------------------
 class Control:
     def __init__(self, name, coverage, disruption, requires=()):
@@ -92,14 +93,15 @@ CONTROLS = [
     Control("MFA",          {("USERNET","ADMIN"):0.50,("ADMIN","APPSRV"):0.40}, 1.0),
     Control("DLP",          {("APPSRV","DBSRV"):0.35,("ENCLAVE","ENCDATA"):0.40}, 1.5),
     Control("XDR",          {}, 1.5, requires=("EDR","NDR")),   # correlation booster
-    Control("XferGuard",    {("XFER","ENCLAVE"):0.55}, 2.5),     # cross-domain guard
+    Control("XferGuard",    {("XFER","ENCLAVE"):0.55}, 2.5),     # transfer-point controls
     Control("SOAR",         {}, 2.0, requires=("SIEM",)),        # containment booster
 ]
 CMAP = {c.name:c for c in CONTROLS}
 
-# Booster semantics (modelled): SIEM gives +10% relative eff to detection controls;
-# XDR multiplies EDR&NDR coverage eff by 1.25; SOAR multiplies all detection eff by 1.15
-# (caps applied so eff stays < 1).
+# Booster semantics (modelling assumptions, not measured): for the detection controls
+# EDR, NDR and DLP, the residual failure probability (1 - eff) is multiplied by 0.90 when
+# the SIEM is deployed and by 0.87 when SOAR is deployed; for EDR and NDR it is also
+# multiplied by 0.80 when XDR is deployed. Effectiveness is capped at 0.95.
 DETECTION_CONTROLS = {"EDR","NDR","DLP"}
 
 def effective_edge_probs(S):
@@ -121,28 +123,21 @@ def effective_edge_probs(S):
     return p
 
 # ---------------------------------------------------------------------------
-# 3. Risk via common-random-number live-edge sampling (makes g submodular).
+# 3. Risk via common-random-number live-edge sampling (makes g monotone).
 # ---------------------------------------------------------------------------
 def sample_thresholds(n_samples, seed=7):
     r = np.random.default_rng(seed)
     return {e: r.random(n_samples) for e in EDGES}   # u_e ~ U(0,1) per sample
 
 def risk(S, thresholds, n_samples):
-    """Value-weighted expected reachability R(S) under fixed live-edge samples."""
+    """Value-weighted expected reachability R(S) from ENTRY only, under fixed live-edge samples."""
     p = effective_edge_probs(set(S))
-    # Precompute active-edge boolean per sample
-    reach_value = 0.0
-    nodes = list(NODES)
-    # Build adjacency
     adj = {}
     for (u,v) in EDGES: adj.setdefault(u,[]).append(v)
-    total = 0.0
     val = NODES
     acc = np.zeros(n_samples)
-    # For efficiency, do BFS per sample using vectorised edge-active masks
     edge_active = {e: (thresholds[e] < p[e]) for e in EDGES}
     for s in range(n_samples):
-        # BFS from ENTRY
         seen = {ENTRY}
         stack=[ENTRY]
         while stack:
@@ -155,7 +150,8 @@ def risk(S, thresholds, n_samples):
 
 def risk_fast(S, thresholds, n_samples):
     """Value-weighted expected reachability R(S), averaged over the assume-breach
-    seed distribution SEEDS, using fixed live-edge samples (common random numbers)."""
+    seed distribution SEEDS, using fixed live-edge samples (common random numbers).
+    The start node itself is not counted (a != s in Eq. (1) of the paper)."""
     p = effective_edge_probs(set(S))
     active = {e:(thresholds[e] < p[e]) for e in EDGES}
     adj=[]
@@ -187,11 +183,12 @@ def gain(S, thresholds, n_samples):
     return R_EMPTY - r
 
 if __name__=="__main__":
-    th = sample_thresholds(40000)
-    r0,reach0 = risk_fast([], th, 40000)
-    rAll,reachAll = risk_fast([c.name for c in CONTROLS], th, 40000)
+    N = 12000   # same sample count as the paper (Sec. 6.1, Sec. 7.1)
+    th = sample_thresholds(N)
+    r0,reach0 = risk_fast([], th, N)
+    rAll,reachAll = risk_fast([c.name for c in CONTROLS], th, N)
     print(f"Baseline risk R0 = {r0:.3f}")
     print(f"Full-stack risk  = {rAll:.3f}  ({100*(r0-rAll)/r0:.1f}% reduction)")
-    print("Baseline reach prob of high-value nodes:")
+    print("Baseline vs full-stack reach probability of high-value nodes:")
     for n in ("DBSRV","BACKUP","ENCLAVE","ENCDATA"):
-        print(f"  {n:8s} baseline={reach0[n]:.3f}  full={reachAll[n]:.3f}")
+        print(f"  {n:8s} baseline={100*reach0[n]:.2f}%  full={100*reachAll[n]:.2f}%")

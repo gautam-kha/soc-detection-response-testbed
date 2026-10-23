@@ -1,0 +1,300 @@
+{
+ "R0": 19.592366666666667,
+ "R0_se": 0.17614991565937893,
+ "R0_rel_se_pct": 0.8990742091361036,
+ "independent_samples": {
+  "exact_optimum": {
+   "pct_opt": 100.0,
+   "ph1": 58.1,
+   "ph3": 90.6
+  },
+  "prereq_aware_greedy": {
+   "pct_opt": 95.9,
+   "ph1": 45.3,
+   "ph3": 88.4
+  },
+  "density_greedy": {
+   "pct_opt": 93.7,
+   "ph1": 45.3,
+   "ph3": 77.8
+  },
+  "gain_only": {
+   "pct_opt": 91.5,
+   "ph1": 46.3,
+   "ph3": 80.1
+  },
+  "roadmap_order": {
+   "pct_opt": 91.0,
+   "ph1": 13.3,
+   "ph3": 89.3
+  },
+  "cost_only": {
+   "pct_opt": 86.7,
+   "ph1": 28.7,
+   "ph3": 83.2
+  },
+  "full_stack_removed": 96.6
+ },
+ "scenarios": [
+  {
+   "scenario": "base",
+   "xfer_phase_opt": 7,
+   "xfer_phase_pa": 7,
+   "pa_pct_opt": 96.0,
+   "encdata_reach_base_pct": 1.77,
+   "opt_phases": [
+    [
+     "EDR",
+     "SIEM"
+    ],
+    [
+     "NDR",
+     "PerimFW_IPS",
+     "XDR"
+    ],
+    [
+     "DLP",
+     "PAM"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "Email_Web_GW",
+     "MFA",
+     "SOAR"
+    ],
+    [
+     "NAC"
+    ],
+    [
+     "XferGuard"
+    ]
+   ],
+   "pa_phases": [
+    [
+     "MFA",
+     "DLP",
+     "PerimFW_IPS"
+    ],
+    [
+     "SIEM",
+     "EDR"
+    ],
+    [
+     "NDR",
+     "PAM"
+    ],
+    [
+     "XDR",
+     "SOAR"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "NAC",
+     "Email_Web_GW"
+    ],
+    [
+     "XferGuard"
+    ]
+   ]
+  },
+  {
+   "scenario": "compromised import (10% of breaches start at the transfer point)",
+   "xfer_phase_opt": 5,
+   "xfer_phase_pa": 4,
+   "pa_pct_opt": 96.3,
+   "encdata_reach_base_pct": 2.35,
+   "opt_phases": [
+    [
+     "EDR",
+     "SIEM"
+    ],
+    [
+     "NDR",
+     "PerimFW_IPS",
+     "XDR"
+    ],
+    [
+     "DLP",
+     "PAM"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "MFA",
+     "XferGuard"
+    ],
+    [
+     "Email_Web_GW",
+     "SOAR"
+    ],
+    [
+     "NAC"
+    ]
+   ],
+   "pa_phases": [
+    [
+     "MFA",
+     "DLP",
+     "PerimFW_IPS"
+    ],
+    [
+     "SIEM",
+     "EDR"
+    ],
+    [
+     "NDR",
+     "PAM"
+    ],
+    [
+     "XDR",
+     "XferGuard"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "SOAR",
+     "Email_Web_GW"
+    ],
+    [
+     "NAC"
+    ]
+   ]
+  },
+  {
+   "scenario": "higher transfer exposure (step into enclave 0.12 -> 0.40)",
+   "xfer_phase_opt": 5,
+   "xfer_phase_pa": 4,
+   "pa_pct_opt": 95.9,
+   "encdata_reach_base_pct": 6.01,
+   "opt_phases": [
+    [
+     "EDR",
+     "SIEM"
+    ],
+    [
+     "MFA",
+     "NDR",
+     "XDR"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "PAM",
+     "SOAR"
+    ],
+    [
+     "DLP",
+     "XferGuard"
+    ],
+    [
+     "NAC",
+     "PerimFW_IPS"
+    ],
+    [
+     "Email_Web_GW"
+    ]
+   ],
+   "pa_phases": [
+    [
+     "MFA",
+     "DLP",
+     "PerimFW_IPS"
+    ],
+    [
+     "SIEM",
+     "EDR"
+    ],
+    [
+     "NDR",
+     "PAM"
+    ],
+    [
+     "XDR",
+     "XferGuard"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "SOAR",
+     "Email_Web_GW"
+    ],
+    [
+     "NAC"
+    ]
+   ]
+  },
+  {
+   "scenario": "enclave foothold (5% of breaches start inside the enclave)",
+   "xfer_phase_opt": 7,
+   "xfer_phase_pa": 6,
+   "pa_pct_opt": 96.3,
+   "encdata_reach_base_pct": 4.91,
+   "opt_phases": [
+    [
+     "EDR",
+     "SIEM"
+    ],
+    [
+     "DLP",
+     "MFA",
+     "NDR"
+    ],
+    [
+     "PAM",
+     "XDR"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "Email_Web_GW",
+     "PerimFW_IPS",
+     "SOAR"
+    ],
+    [
+     "NAC"
+    ],
+    [
+     "XferGuard"
+    ]
+   ],
+   "pa_phases": [
+    [
+     "DLP",
+     "MFA",
+     "PerimFW_IPS"
+    ],
+    [
+     "SIEM",
+     "EDR"
+    ],
+    [
+     "NDR",
+     "XDR",
+     "Email_Web_GW"
+    ],
+    [
+     "PAM",
+     "SOAR"
+    ],
+    [
+     "MicroSeg"
+    ],
+    [
+     "XferGuard"
+    ],
+    [
+     "NAC"
+    ]
+   ]
+  }
+ ]
+}
