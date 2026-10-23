@@ -1,0 +1,36 @@
+<group name="phase4,">
+    <rule id="110300" level="5">
+          <decoded_as>json</decoded_as>
+          <field name="phase4">^true$</field>
+          <description>Phase 4 benign validation event: $(scenario), event $(event_id)</description>
+          <group>phase4_marker,</group>
+    </rule>
+
+    <rule id="110301" level="8">
+          <if_sid>110300</if_sid>
+          <field name="scenario">^auth_failure$</field>
+          <description>Phase 4 simulated authentication-failure marker: $(event_id)</description>
+          <group>authentication_failures,phase4_positive,</group>
+    </rule>
+
+    <rule id="110302" level="10">
+          <if_sid>110300</if_sid>
+          <field name="scenario">^lateral_marker$</field>
+          <description>Phase 4 simulated lateral-movement marker: $(event_id)</description>
+          <group>lateral_movement,phase4_positive,</group>
+    </rule>
+
+    <rule id="110303" level="9">
+          <if_sid>110300</if_sid>
+          <field name="scenario">^data_access$</field>
+          <description>Phase 4 simulated protected-data access marker: $(event_id)</description>
+          <group>data_access,phase4_positive,</group>
+    </rule>
+
+    <rule id="110304" level="3">
+          <if_sid>110300</if_sid>
+          <field name="scenario">^control$</field>
+          <description>Phase 4 negative-control marker: $(event_id)</description>
+          <group>phase4_control,</group>
+    </rule>
+</group>
