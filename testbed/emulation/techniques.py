@@ -26,14 +26,16 @@ COMMANDS = {
     "T1486":     f"mkdir -p {SB}/stage; for i in 1 2 3 4 5; do printf d > {SB}/stage/f$i.txt; mv {SB}/stage/f$i.txt {SB}/stage/f$i.txt.enc 2>/dev/null; done",
 }
 
-# Linux sub-technique IDs used in the paper (Table 3). The keys above keep the IDs
-# recorded in the original runs and ground-truth files; these aliases map the
-# Linux IDs to the same commands, so either ID can be looked up.
+# IDs used in the paper (Table 3). The keys above keep the IDs recorded in the
+# original scripts and ground-truth files. The paper lists the Unix-shell
+# sub-technique and, where a command only leaves a trace of the technique, the
+# parent technique; these aliases map those IDs to the same commands. This kit was
+# not used for the runs in Table 6 (see testbed/runs/ and phase4/).
 ALIASES = {
-    "T1059.004": "T1059.003",   # Unix shell            (recorded as Windows Command Shell)
-    "T1053.003": "T1053.005",   # cron                  (recorded as Scheduled Task)
-    "T1003.008": "T1003.001",   # /etc/passwd, /etc/shadow (recorded as LSASS Memory)
-    "T1070.002": "T1070.001",   # clear Linux logs      (recorded as Clear Windows Event Logs)
+    "T1059.004": "T1059.003",   # Unix shell       (recorded as Windows Command Shell)
+    "T1053":     "T1053.005",   # scheduled task/job: a job file is written, nothing is scheduled
+    "T1003":     "T1003.001",   # OS credential dumping: a credential file is read
+    "T1070":     "T1070.001",   # indicator removal: a log file in the sandbox is truncated
 }
 for _linux_id, _recorded_id in ALIASES.items():
     COMMANDS[_linux_id] = COMMANDS[_recorded_id]
