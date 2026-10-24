@@ -1,0 +1,4 @@
+# Signature/IOC baseline (perimeter/AV style): known-bad filenames / static IOCs.
+rules:
+  - id: BASE-001 ; name: Known-bad dropper filename ; field: file ; regex: "invoice\.pdf\.exe"
+  - id: BASE-002 ; name: Static C2 IOC             ; field: net  ; regex: "evil-c2\.example"

@@ -1,0 +1,12 @@
+# Generic behavioural analytics on REAL syscall telemetry (execve/openat/connect/
+# rename). These are common Sigma-style heuristics authored independently of the
+# emulation set; some techniques (LOLBin / benign-looking) are intentionally not
+# covered, so measured coverage is honest rather than 100% by construction.
+rules:
+  - id: G-ENCODED-CMD   ; name: Encoded/obfuscated command   ; attck: T1059.003 ; field: argv ; regex: "base64( +-d| +--decode)|FromBase64|-enc(odedcommand)?"
+  - id: G-CRED-ACCESS   ; name: Credential-store access       ; attck: T1003.001 ; field: file ; regex: "/etc/shadow|lsass|credential|\.aws/credentials|\.gnupg"
+  - id: G-LOG-TAMPER    ; name: Log truncation / tamper       ; attck: T1070.001 ; field: trunc; regex: "\.log(\s|$)"
+  - id: G-PORTSCAN      ; name: Multiple-port connect (scan)  ; attck: T1046     ; field: scan ; regex: "true"
+  - id: G-EGRESS-ODD    ; name: Egress to non-standard port   ; attck: T1041     ; field: oddport ; regex: "true"
+  - id: G-MASS-ENC      ; name: Mass rename to .enc/.locked   ; attck: T1486     ; field: massenc ; regex: "true"
+  - id: G-ARCHIVE-ENC   ; name: Archive then base64 (exfil prep); attck: T1027   ; field: argv ; regex: "base64 .*(gz|zip|tar)"
