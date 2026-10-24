@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "profile": "baseline",
+    "detection_coverage_pct": 9.1,
+    "median_mttd_s": 329.1,
+    "median_mttr_s": 14400.0,
+    "alerts_per_run": 1.0,
+    "per_technique_coverage": {
+      "T1003.001": 0,
+      "T1005": 0,
+      "T1021.002": 0,
+      "T1027": 0,
+      "T1041": 0,
+      "T1046": 0,
+      "T1053.005": 0,
+      "T1059.003": 0,
+      "T1070.001": 0,
+      "T1486": 0,
+      "T1566.001": 100
+    },
+    "reps": 25,
+    "n_techniques": 11
+  },
+  "proposed": {
+    "profile": "proposed",
+    "detection_coverage_pct": 72.7,
+    "median_mttd_s": 4.0,
+    "median_mttr_s": 1.0,
+    "alerts_per_run": 8.0,
+    "per_technique_coverage": {
+      "T1003.001": 100,
+      "T1005": 0,
+      "T1021.002": 0,
+      "T1027": 100,
+      "T1041": 100,
+      "T1046": 100,
+      "T1053.005": 0,
+      "T1059.003": 100,
+      "T1070.001": 100,
+      "T1486": 100,
+      "T1566.001": 100
+    },
+    "reps": 25,
+    "n_techniques": 11
+  },
+  "telemetry": "real strace syscalls",
+  "ruleset": "independent generic behavioural + signatures (non-tuned)"
+}
