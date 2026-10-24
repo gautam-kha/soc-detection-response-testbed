@@ -13,9 +13,12 @@ the project label `iciss` used when the runs were recorded; it was left unchange
 ## Run 1 - single host (`run1_single_host/`)
 
 Eleven benign technique proxies (`emulate_all.sh`) run on one Linux host inside a temporary sandbox
-directory; `strace` records their `execve`, `openat`, `connect` and `rename` system calls. Two rule
-sets are applied to the same traces: the baseline (`rules/baseline_rules.yml`, signatures only) and
-the layered set (the same signatures plus the generic behavioural rules in `rules/sigma_generic.yml`).
+directory; `strace` records their `execve`, `openat`, `connect` and `rename` system calls. The script
+runs the proxy workload separately for each rule set, 25 times each: the baseline
+(`rules/baseline_rules.yml`, signatures only) and the layered set (the same signatures plus the
+generic behavioural rules in `rules/sigma_generic.yml`). The two profiles therefore see separate
+executions of the same commands, not one shared trace. The raw `strace` files are written to a
+temporary directory and deleted after each repetition, so they are not part of the release.
 
 ```
 cd run1_single_host
