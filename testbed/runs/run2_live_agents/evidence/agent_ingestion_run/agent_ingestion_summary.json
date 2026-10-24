@@ -1,0 +1,24 @@
+{
+  "endpoint_ground_truth_events": 150,
+  "wazuh_manager_matched_alerts": 150,
+  "unique_detected_events": 150,
+  "agent_ingestion_coverage_percent": 100.0,
+  "zones_expected": [
+    "data-zone",
+    "identity-zone",
+    "user-zone"
+  ],
+  "zones_detected": [
+    "data-zone",
+    "identity-zone",
+    "user-zone"
+  ],
+  "zone_coverage_percent": 100.0,
+  "agents_detected": [
+    "iciss-agent-data-zone",
+    "iciss-agent-identity-zone",
+    "iciss-agent-user-zone"
+  ],
+  "median_agent_ingestion_delay_seconds": 16.655,
+  "p95_agent_ingestion_delay_seconds": 31.592
+}
