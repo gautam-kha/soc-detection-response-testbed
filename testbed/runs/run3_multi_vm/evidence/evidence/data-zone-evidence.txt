@@ -1,0 +1,35 @@
+role=agent
+zone=data-zone
+captured_utc=2026-06-27T09:19:57Z
+hostname=wazuh-data-zone-p3
+private_ips=10.131.4.5 
+os=Ubuntu 22.04.5 LTS
+kernel=5.15.0-161-generic
+vcpus=2
+cpu_model=AMD EPYC-Milan Processor
+memory_kib=4005712
+root_bytes=31024283648
+root_used_bytes=1737187328
+root_available_bytes=29270319104
+chrony	4.2-2ubuntu2
+wazuh-agent	4.12.0-1
+active
+active
+60 /var/ossec/logs/iciss_endpoint_events.jsonl
+670b219029adc93306a30f0879718c302ac90c57831610344a41b10f7ea755f9  /etc/chrony/chrony.conf
+Reference ID    : 0A830002 (10.131.0.2)
+Stratum         : 7
+Ref time (UTC)  : Sat Jun 27 09:19:38 2026
+System time     : 0.000025393 seconds slow of NTP time
+Last offset     : -0.000042232 seconds
+RMS offset      : 0.000047508 seconds
+Frequency       : 12.940 ppm fast
+Residual freq   : -0.012 ppm
+Skew            : 0.410 ppm
+Root delay      : 0.004603017 seconds
+Root dispersion : 0.010642245 seconds
+Update interval : 65.0 seconds
+Leap status     : Normal
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^* 10.131.0.2                    6   6   377    28    -35us[  -78us] +/-   13ms

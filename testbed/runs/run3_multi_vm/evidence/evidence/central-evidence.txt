@@ -1,0 +1,54 @@
+role=central
+zone=central
+captured_utc=2026-06-27T09:19:03Z
+hostname=wazuh-central-p3
+private_ips=10.131.0.2 
+os=Ubuntu 22.04.5 LTS
+kernel=5.15.0-161-generic
+vcpus=8
+cpu_model=AMD EPYC-Milan Processor
+memory_kib=16372048
+root_bytes=103865303040
+root_used_bytes=18665029632
+root_available_bytes=85183496192
+chrony	4.2-2ubuntu2
+wazuh-dashboard	4.12.0-1
+wazuh-indexer	4.12.0-1
+wazuh-manager	4.12.0-1
+active
+active
+active
+active
+
+Wazuh agent_control. List of available agents:
+   ID: 000, Name: wazuh-central-p3 (server), IP: 127.0.0.1, Active/Local
+   ID: 001, Name: iciss-p3-user-zone, IP: any, Active
+   ID: 002, Name: iciss-p3-identity-zone, IP: any, Active
+   ID: 003, Name: iciss-p3-data-zone, IP: any, Active
+
+659f3428565e260271b54ced7a7ef7d7fffea6e2cece2411ec91fa754d23cf76  /var/ossec/etc/rules/local_rules.xml
+e5b2da9d157ffcb216bbfd1ad9c3e325a7b4314e2bc2d46a67394c46dfae8f9e  /var/ossec/etc/decoders/local_decoder.xml
+8cf82f1d433a2fa658c37970230b8defc57372773fe43f00bdecf62c4349816a  /etc/chrony/chrony.conf
+Reference ID    : ACECB40F (172-236-180-15.ip.linodeusercontent.com)
+Stratum         : 6
+Ref time (UTC)  : Sat Jun 27 09:16:56 2026
+System time     : 0.000036485 seconds fast of NTP time
+Last offset     : +0.000062285 seconds
+RMS offset      : 0.000072857 seconds
+Frequency       : 12.807 ppm fast
+Residual freq   : +0.014 ppm
+Skew            : 0.437 ppm
+Root delay      : 0.003857651 seconds
+Root dispersion : 0.010907508 seconds
+Update interval : 130.4 seconds
+Leap status     : Normal
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^- alphyn.canonical.com          2   7   377   126    +15ms[  +15ms] +/-  151ms
+^- prod-ntp-3.ntp4.ps5.cano>     2   7   377   123  +7612us[+7612us] +/-   70ms
+^- prod-ntp-5.ntp1.ps5.cano>     2   7   377   123  +4703us[+4703us] +/-   67ms
+^- prod-ntp-4.ntp4.ps5.cano>     2   7   377   125  +1555us[+1555us] +/-   68ms
+^- ntp1.blr.in.hojmark.net       2   7   317    59  +9764us[+9764us] +/-   92ms
+^- 172-235-18-237.ip.linode>     2   7   377    56  +1968us[+1968us] +/-   94ms
+^* 172-236-180-15.ip.linode>     5   7   377   127   +534us[ +596us] +/-   14ms
+^- ntp1.ggsrv.de                 2   7   377   125   -391us[ -391us] +/-   78ms

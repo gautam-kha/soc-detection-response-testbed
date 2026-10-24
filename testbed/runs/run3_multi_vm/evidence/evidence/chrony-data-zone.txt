@@ -1,0 +1,17 @@
+Reference ID    : 0A830002 (10.131.0.2)
+Stratum         : 7
+Ref time (UTC)  : Sat Jun 27 09:14:14 2026
+System time     : 0.000000047 seconds fast of NTP time
+Last offset     : -0.000051124 seconds
+RMS offset      : 0.000054819 seconds
+Frequency       : 12.985 ppm fast
+Residual freq   : -0.027 ppm
+Skew            : 0.902 ppm
+Root delay      : 0.004486676 seconds
+Root dispersion : 0.010919690 seconds
+Update interval : 65.2 seconds
+Leap status     : Normal
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^* 10.131.0.2                    6   6   177    58    -20us[  -71us] +/-   13ms
+670b219029adc93306a30f0879718c302ac90c57831610344a41b10f7ea755f9  /etc/chrony/chrony.conf
