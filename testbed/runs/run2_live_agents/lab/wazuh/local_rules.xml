@@ -1,0 +1,22 @@
+<group name="iciss,">
+  <rule id="110001" level="7">
+    <field name="iciss_stage">S2</field>
+    <description>ICISS proposed discovery marker</description>
+  </rule>
+  <rule id="110002" level="10">
+    <field name="iciss_stage">S3</field>
+    <description>ICISS proposed honeytoken credential-access marker</description>
+  </rule>
+  <rule id="110003" level="10">
+    <field name="iciss_stage">S5</field>
+    <description>ICISS proposed privileged-action marker</description>
+  </rule>
+  <rule id="110004" level="10">
+    <field name="iciss_stage">S6</field>
+    <description>ICISS proposed crown-jewel data-access marker</description>
+  </rule>
+  <rule id="110005" level="8">
+    <field name="iciss_stage">S9</field>
+    <description>ICISS proposed scheduled-task persistence marker</description>
+  </rule>
+</group>

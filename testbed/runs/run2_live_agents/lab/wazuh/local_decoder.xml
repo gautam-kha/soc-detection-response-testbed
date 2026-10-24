@@ -1,0 +1,4 @@
+<decoder name="iciss-json">
+  <prematch>iciss_lab</prematch>
+  <plugin_decoder>JSON_Decoder</plugin_decoder>
+</decoder>
