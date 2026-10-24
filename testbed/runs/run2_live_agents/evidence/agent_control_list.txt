@@ -1,0 +1,7 @@
+
+Wazuh agent_control. List of available agents:
+   ID: 000, Name: wazuh.manager (server), IP: 127.0.0.1, Active/Local
+   ID: 001, Name: iciss-agent-identity-zone, IP: any, Active
+   ID: 002, Name: iciss-agent-data-zone, IP: any, Active
+   ID: 003, Name: iciss-agent-user-zone, IP: any, Active
+
