@@ -6,7 +6,7 @@ Financial Services and Pharmaceuticals."* It contains the migration-scheduling m
 comparison, and the scripts, ground truth, logs and metrics of the four testbed runs in Table 6.
 
 Identifying material (organisation, personnel, exact addressing, hosting-provider names,
-WireGuard keys, credentials) has been removed. One real routable address was replaced with the
+WireGuard keys, SSH key fingerprints, credentials) has been removed. One real routable address was replaced with the
 RFC 5737 documentation address `203.0.113.10`; internal overlay addresses are private (RFC 1918).
 No secrets are present; scripts read credentials from environment variables or token files at run time.
 
@@ -91,15 +91,20 @@ Runs 1-3: see `testbed/runs/README.md`.
 ## Integrity manifests
 
 `SHA256SUMS_original_evidence.txt` is the manifest of the first release, kept unchanged. 33 of its
-46 entries still match, including every run 4 log, `phase4/ground_truth.jsonl`,
-`phase4/shuffle_executions.jsonl` and `phase4/metrics/*`. Ten entries differ because the files were
-edited later: this README, `LICENSE`, `model/estate_model.py`, `phase4/methodology/` scripts 10, 11,
-13 and 15, `phase4/methodology/METHODOLOGY.md`, `testbed/README_multihost.md` and
-`testbed/emulation/techniques.py`. Three entries are not in this release: `.gitignore`, and the two
+46 entries still match, including every other run 4 log, `phase4/ground_truth.jsonl`,
+`phase4/shuffle_executions.jsonl` and `phase4/metrics/*`. Eleven entries differ because the files
+were edited later: this README, `LICENSE`, `model/estate_model.py`, `phase4/logs/wazuh-alerts.jsonl`
+(see below), `phase4/methodology/` scripts 10, 11, 13 and 15, `phase4/methodology/METHODOLOGY.md`,
+`testbed/README_multihost.md` and `testbed/emulation/techniques.py`. Three entries are not in this release: `.gitignore`, and the two
 rule files that were renamed to `phase4.rules` and `phase4-rules.xml` (the project label was also
 removed from their text). Files added later are not listed in it. `SHA256SUMS.txt` covers every file
 of this release except itself. `testbed/runs/PROVENANCE.sha256` links each run 1-3 file to the file
 as recorded.
+
+In `phase4/logs/wazuh-alerts.jsonl`, the SSH public-key fingerprint in the 151 SSH log-in records was
+replaced with `SHA256:[redacted]`; no other byte was changed. These records are unrelated to the
+markers, and the run 4 metrics recomputed from the edited file are identical to
+`phase4/metrics/metrics_summary.json`.
 
 `model/analysis.py`, `model/ordering_compare.py`, `model/fig_ordering.py`, `model/figs_gray.py`,
 `model/params.py`, `model/results.json` and `model/ordering_results.json` are from an earlier
