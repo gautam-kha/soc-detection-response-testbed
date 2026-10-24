@@ -1,8 +1,9 @@
 # Multi-host testbed kit
 
-This kit deploys the open-source detection and response testbed used for the
-multi-host runs in the paper (Table 6). It needs no cloud service and runs on a
-single self-hosted Linux machine with Docker.
+This kit deploys an open-source detection and response testbed on a single
+self-hosted Linux machine with Docker. It is an additional kit: it was not used
+to produce the results in Table 6 of the paper. The scripts and evidence of
+those runs are in `runs/` (runs 1-3) and `../phase4/` (run 4).
 
 ## Components
 
@@ -16,8 +17,8 @@ single self-hosted Linux machine with Docker.
 
 `emulation/attack_emulation_plan.yml` lists seven stages and their ATT&CK
 techniques. `emulation/techniques.py` gives one benign Linux command per
-technique. Each command works only inside `/tmp/atk` and produces file, process
-or socket activity of the same kind as the technique.
+technique. Each command works only inside `/tmp/atk` and leaves one observable
+trace of the technique (a file, process or socket event), not the full technique.
 
 ## Running
 
