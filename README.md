@@ -81,7 +81,12 @@ Runs 1-3: see `testbed/runs/README.md`.
   events there.
 - The scripts in `phase4/methodology/` were edited after the run to remove a project label from file
   names, paths, service names and headers. The logs and `ground_truth.jsonl` were not edited and still
-  contain that label (for example in URL paths such as `/iciss/...`).
+  contain that label (for example in URL paths such as `/iciss/...`). The same applies to the two
+  rule files: during the run they were named `iciss-phase4.rules` and `iciss-phase4-rules.xml` and
+  matched the URL paths `/iciss/...` (Suricata) and the JSON field `iciss_phase4` (Wazuh), which is
+  what the released logs show. `phase4.rules` and `phase4-rules.xml` are those files after renaming
+  and relabelling; to re-run them against the released logs, use `/iciss/` in the Suricata URL
+  patterns and `iciss_phase4` as the Wazuh field and group name.
 
 ## Integrity manifests
 
