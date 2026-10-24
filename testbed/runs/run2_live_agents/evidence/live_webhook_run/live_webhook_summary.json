@@ -1,0 +1,8 @@
+{
+  "responses_attempted": 420,
+  "webhook_posts_received": 420,
+  "responses_matched_by_id": 420,
+  "delivery_success_percent": 100.0,
+  "median_webhook_delivery_delay_seconds": 0.001,
+  "p95_webhook_delivery_delay_seconds": 0.001
+}
