@@ -1,6 +1,6 @@
-# Testbed runs 1-3 (paper Table 6)
+# Testbed runs 1-3 (paper Table 5)
 
-This folder holds the scripts, ground truth, raw outputs and metric summaries of Table 6, runs 1-3.
+This folder holds the scripts, ground truth, raw outputs and metric summaries of Table 5, runs 1-3.
 Run 4 (six-VM full stack) is in `../../phase4/`. `PROVENANCE.sha256` gives, for every file here, the
 SHA-256 of the file as recorded and as released.
 
@@ -34,7 +34,7 @@ sets them from constants (4 s and 1 s for the layered set; a random draw within 
 and 4 h for the baseline). The paper does not report them.
 
 The emulation scripts and records use the IDs T1059.003, T1053.005, T1003.001 and T1070.001. The
-paper (Table 3) lists T1059.004 (the proxy runs a bash command), and the parent techniques T1053,
+paper (Table 2) lists T1059.004 (the proxy runs a bash command), and the parent techniques T1053,
 T1003 and T1070, because the proxies only write a job file, read a dummy credential-store file and
 truncate a log file in the sandbox. Each proxy reproduces one observable trace of its technique,
 not the full technique; for example, the T1486 proxy renames files to `.enc` without encrypting them.
