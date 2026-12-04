@@ -1,0 +1,6223 @@
+{
+ "topology": {
+  "3.0": {
+   "n": 50,
+   "exact_optimum": {
+    "mean": 100.0,
+    "min": 100.0
+   },
+   "prereq_aware_greedy": {
+    "mean": 91.4,
+    "min": 64.9
+   },
+   "density_greedy": {
+    "mean": 89.1,
+    "min": 64.9
+   },
+   "gain_only": {
+    "mean": 89.2,
+    "min": 67.5
+   },
+   "roadmap_order": {
+    "mean": 87.4,
+    "min": 48.8
+   },
+   "cost_only": {
+    "mean": 82.9,
+    "min": 54.3
+   },
+   "random": {
+    "mean": 80.4,
+    "min": 66.1
+   },
+   "pa_ge_density_greedy": 50,
+   "pa_gt_density_greedy": 12,
+   "pa_ge_gain_only": 35,
+   "pa_gt_gain_only": 25,
+   "pa_ge_roadmap_order": 34,
+   "pa_gt_roadmap_order": 34,
+   "pa_ge_cost_only": 46,
+   "pa_gt_cost_only": 46,
+   "all_feasible": true
+  },
+  "4.0": {
+   "n": 50,
+   "exact_optimum": {
+    "mean": 100.0,
+    "min": 100.0
+   },
+   "prereq_aware_greedy": {
+    "mean": 96.6,
+    "min": 74.0
+   },
+   "density_greedy": {
+    "mean": 89.0,
+    "min": 68.4
+   },
+   "gain_only": {
+    "mean": 88.9,
+    "min": 65.9
+   },
+   "roadmap_order": {
+    "mean": 89.4,
+    "min": 61.8
+   },
+   "cost_only": {
+    "mean": 87.5,
+    "min": 70.2
+   },
+   "random": {
+    "mean": 82.7,
+    "min": 70.7
+   },
+   "pa_ge_density_greedy": 50,
+   "pa_gt_density_greedy": 40,
+   "pa_ge_gain_only": 44,
+   "pa_gt_gain_only": 42,
+   "pa_ge_roadmap_order": 44,
+   "pa_gt_roadmap_order": 44,
+   "pa_ge_cost_only": 47,
+   "pa_gt_cost_only": 47,
+   "all_feasible": true
+  },
+  "5.0": {
+   "n": 50,
+   "exact_optimum": {
+    "mean": 100.0,
+    "min": 100.0
+   },
+   "prereq_aware_greedy": {
+    "mean": 98.8,
+    "min": 94.5
+   },
+   "density_greedy": {
+    "mean": 91.9,
+    "min": 77.9
+   },
+   "gain_only": {
+    "mean": 91.5,
+    "min": 77.1
+   },
+   "roadmap_order": {
+    "mean": 91.7,
+    "min": 70.6
+   },
+   "cost_only": {
+    "mean": 89.9,
+    "min": 69.5
+   },
+   "random": {
+    "mean": 86.2,
+    "min": 76.9
+   },
+   "pa_ge_density_greedy": 50,
+   "pa_gt_density_greedy": 47,
+   "pa_ge_gain_only": 49,
+   "pa_gt_gain_only": 49,
+   "pa_ge_roadmap_order": 50,
+   "pa_gt_roadmap_order": 50,
+   "pa_ge_cost_only": 50,
+   "pa_gt_cost_only": 50,
+   "all_feasible": true
+  }
+ },
+ "scale": {
+  "13": {
+   "n": 4,
+   "t_exact_median": 12.1,
+   "t_greedy_median": 0.235,
+   "pct_opt_mean": 97.8,
+   "pct_opt_min": 94.9
+  },
+  "15": {
+   "n": 4,
+   "t_exact_median": 43.3,
+   "t_greedy_median": 0.326,
+   "pct_opt_mean": 97.8,
+   "pct_opt_min": 94.5
+  },
+  "17": {
+   "n": 4,
+   "t_exact_median": 141.71,
+   "t_greedy_median": 0.251,
+   "pct_opt_mean": 97.1,
+   "pct_opt_min": 92.5
+  },
+  "19": {
+   "t_greedy_only_median": 0.278
+  },
+  "21": {
+   "t_greedy_only_median": 0.344
+  },
+  "25": {
+   "t_greedy_only_median": 0.464
+  },
+  "31": {
+   "t_greedy_only_median": 0.705
+  }
+ },
+ "scenarios": {
+  "base": {
+   "exact_optimum": 100.0,
+   "prereq_aware_greedy": 96.0,
+   "density_greedy": 93.7,
+   "gain_only": 91.7,
+   "roadmap_order": 90.8,
+   "cost_only": 86.7,
+   "random": 86.1,
+   "feasible": true
+  },
+  "edge_prob_x0.7": {
+   "exact_optimum": 100.0,
+   "prereq_aware_greedy": 95.0,
+   "density_greedy": 93.1,
+   "gain_only": 93.6,
+   "roadmap_order": 89.5,
+   "cost_only": 84.1,
+   "random": 84.0,
+   "feasible": true
+  },
+  "edge_prob_x1.3": {
+   "exact_optimum": 100.0,
+   "prereq_aware_greedy": 96.9,
+   "density_greedy": 90.9,
+   "gain_only": 91.2,
+   "roadmap_order": 92.9,
+   "cost_only": 89.3,
+   "random": 87.8,
+   "feasible": true
+  },
+  "identity_disruption_x2": {
+   "exact_optimum": 100.0,
+   "prereq_aware_greedy": 100.0,
+   "density_greedy": 89.0,
+   "gain_only": 88.2,
+   "roadmap_order": 86.2,
+   "cost_only": 90.8,
+   "random": 83.8,
+   "feasible": true
+  },
+  "changed_prerequisites": {
+   "exact_optimum": 100.0,
+   "prereq_aware_greedy": 98.8,
+   "density_greedy": 98.1,
+   "gain_only": 96.3,
+   "roadmap_order": 90.9,
+   "cost_only": 88.8,
+   "random": 88.1,
+   "feasible": true
+  }
+ },
+ "topology_runs": [
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.37586391526735,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.16740370303744,
+    "ph1": 34.587266920047234,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.61983595658265,
+    "ph1": 34.587266920047234,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 81.10575308772957,
+    "ph1": 34.587266920047234,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 82.8224017140357,
+    "ph1": 34.587266920047234,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.27997800010847,
+    "ph1": 23.53099339263703,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 71.89809246919133
+   },
+   "instance": 0,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 60.04926890600955,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.21545777139053,
+    "ph1": 55.948285363232436,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 77.30687994975781,
+    "ph1": 36.091703157880836,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 77.30687994975781,
+    "ph1": 36.091703157880836,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 81.87021506045126,
+    "ph1": 33.415968430783195,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.42973605984875,
+    "ph1": 36.091703157880836,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 78.1844678406826
+   },
+   "instance": 0,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 68.23006183083932,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.9583502773787,
+    "ph1": 68.23006183083932,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 88.73136410897277,
+    "ph1": 36.091703157880836,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 83.8603003530122,
+    "ph1": 43.69618658827282,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.79534930853252,
+    "ph1": 53.77009396667847,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.57858057021735,
+    "ph1": 36.091703157880836,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.03908468796045
+   },
+   "instance": 0,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.87322377130845,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.42737225286953,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.84182711319231,
+    "ph1": 37.36652391254493,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.67727040261833,
+    "ph1": 34.17108689770926,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 72.10937631388359,
+    "ph1": 34.17108689770926,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.4839359802305
+   },
+   "instance": 1,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.99026614606815,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.82740791857721,
+    "ph1": 57.084499683187644,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.78956867396539,
+    "ph1": 56.870594011341076,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.44755077019019,
+    "ph1": 34.17108689770926,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.92653450862548,
+    "ph1": 40.26648974054077,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.22326983489754
+   },
+   "instance": 1,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 63.30731117290178,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.97643498438035,
+    "ph1": 63.30731117290178,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.51146523095503,
+    "ph1": 63.30731117290178,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.81700889374899,
+    "ph1": 58.89258199666433,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.16890076001945,
+    "ph1": 53.52498836345426,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.58211584426499,
+    "ph1": 40.26648974054077,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 91.79829677835393
+   },
+   "instance": 1,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 33.54994563433564,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.17633034686857,
+    "ph1": 32.45852018563838,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.17633034686857,
+    "ph1": 32.45852018563838,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.90238921303532,
+    "ph1": 33.54994563433564,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.1088836645492,
+    "ph1": 26.13179368792424,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.60724519440348,
+    "ph1": 22.268732949708742,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.24686930456497
+   },
+   "instance": 2,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 93.0072538788616,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 93.0072538788616,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.01607756989185,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.48138018976637,
+    "ph1": 33.6460504846927,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.91305082377221,
+    "ph1": 34.407998020340486,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.23359721134103
+   },
+   "instance": 2,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.96461989787231,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.96461989787231,
+    "ph1": 49.37843875887634,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.14899578773604,
+    "ph1": 41.03185197708712,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.39164865775824,
+    "ph1": 33.6460504846927,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.54345759099695,
+    "ph1": 34.407998020340486,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.25130225158065
+   },
+   "instance": 2,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 14.658029505041709,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.58889392416448,
+    "ph1": 28.401574268447433,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.58889392416448,
+    "ph1": 28.401574268447433,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.44239809357576,
+    "ph1": 27.7235319699664,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.45505331526093,
+    "ph1": 28.401574268447433,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.59294702682038,
+    "ph1": 28.401574268447433,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 77.74085105140442
+   },
+   "instance": 3,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 36.71109636206867,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 92.84130638686418,
+    "ph1": 31.78124536963246,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.84130638686418,
+    "ph1": 31.78124536963246,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.04841425798105,
+    "ph1": 38.16021005506222,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.83084913069297,
+    "ph1": 18.008258982001973,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.68331606405397,
+    "ph1": 28.401574268447433,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.55452860953795
+   },
+   "instance": 3,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 50.42524047761798,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.52813921482252,
+    "ph1": 46.11344757295035,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.96994476904008,
+    "ph1": 46.11344757295035,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.70843975316218,
+    "ph1": 46.11344757295035,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.9093555395747,
+    "ph1": 37.36812567084573,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.89315171433273,
+    "ph1": 34.49151911694807,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.25064412585043
+   },
+   "instance": 3,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 66.90500796706031,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.51464122436121,
+    "ph1": 66.67947345980052,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.51464122436121,
+    "ph1": 66.67947345980052,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.35146273173342,
+    "ph1": 66.90500796706031,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.3417369832041,
+    "ph1": 66.67947345980052,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 96.67141894436631,
+    "ph1": 66.67947345980052,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.93128889097012
+   },
+   "instance": 4,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.98765820717861,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.04627946921028,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.84242273561469,
+    "ph1": 68.90572768327078,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.75156587142276,
+    "ph1": 55.52584114738581,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 98.50218806501731,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.56606910476674
+   },
+   "instance": 4,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 73.44105568107865,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.1012167180706,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.21327118096981,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.9409688169349,
+    "ph1": 73.44105568107865,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 97.05626012186592,
+    "ph1": 66.67947345980052,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 97.49955825009886,
+    "ph1": 71.55142130394744,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 93.7666090183912
+   },
+   "instance": 4,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 36.395538890595745,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.67855702899045,
+    "ph1": 23.861911851326145,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 77.40973274580139,
+    "ph1": 23.861911851326145,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 70.91571708062871,
+    "ph1": 23.861911851326145,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.1958833616819,
+    "ph1": 21.257081806501013,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.23047801702077,
+    "ph1": 19.153429122940643,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 72.82398107848981
+   },
+   "instance": 5,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 36.395538890595745,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.50715155398382,
+    "ph1": 26.422016619404264,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 73.45208831841744,
+    "ph1": 26.422016619404264,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 72.72292983437531,
+    "ph1": 26.092057889291436,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.74519025096055,
+    "ph1": 26.422016619404264,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.64545444665481,
+    "ph1": 26.422016619404264,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 75.46758136588618
+   },
+   "instance": 5,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 49.36997939927696,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.65808393537105,
+    "ph1": 49.36997939927696,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.48986874741716,
+    "ph1": 29.583102959607015,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 78.62485284558394,
+    "ph1": 27.276096770498928,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.02000774117474,
+    "ph1": 21.257081806501013,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.31742951678355,
+    "ph1": 26.422016619404264,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.39668041216311
+   },
+   "instance": 5,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 0.0,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 77.15949137534913,
+    "ph1": 26.739814556282525,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 77.15949137534913,
+    "ph1": 26.739814556282525,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 77.15945139796032,
+    "ph1": 26.739814556282525,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.21993798789616,
+    "ph1": 13.499508382054776,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 79.93095144655726,
+    "ph1": 13.499508382054776,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 72.84516490752497
+   },
+   "instance": 6,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 42.88515029478628,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.0868013213534,
+    "ph1": 30.451376013006666,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 81.24670154558014,
+    "ph1": 30.451376013006666,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 81.89707903123391,
+    "ph1": 33.949874671417255,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.03418572943205,
+    "ph1": 28.38512673797483,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.70235459619477,
+    "ph1": 17.7555360327084,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.54263741373826
+   },
+   "instance": 6,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 50.342067857869445,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.86760058041618,
+    "ph1": 41.190020073764686,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 83.08386362569479,
+    "ph1": 41.190020073764686,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 80.34221398990128,
+    "ph1": 25.716115562871853,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.84780496945282,
+    "ph1": 13.499508382054776,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.65105861110041,
+    "ph1": 31.972859838773793,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.06319406270131
+   },
+   "instance": 6,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 0.0,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 84.09280599143062,
+    "ph1": 24.888114545120523,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.09280599143062,
+    "ph1": 24.888114545120523,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.34870383835448,
+    "ph1": 34.97860725862042,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.91131740453875,
+    "ph1": 18.01065667705649,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 71.30103630395698,
+    "ph1": 18.01065667705649,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 80.37212423422116
+   },
+   "instance": 7,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 38.867266046629105,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 93.99855010867223,
+    "ph1": 42.99634073933146,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.19372716388524,
+    "ph1": 42.99634073933146,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 86.19372716388524,
+    "ph1": 42.99634073933146,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.56584219187843,
+    "ph1": 18.01065667705649,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 81.283637559779,
+    "ph1": 18.01065667705649,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.86859042207404
+   },
+   "instance": 7,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 58.597033919965554,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.80095212889553,
+    "ph1": 44.75524168154496,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 82.95575431515425,
+    "ph1": 44.75524168154496,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 81.80792194084049,
+    "ph1": 43.74148805044774,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.70633438873192,
+    "ph1": 16.29729232927904,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.43068640465349,
+    "ph1": 25.827535062644987,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.35755478112127
+   },
+   "instance": 7,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 32.63870263801925,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.04601236364672,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.09128351998592,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 85.47373493401587,
+    "ph1": 37.199205440281055,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.36037240037604,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.03993537400198,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 77.75598930926004
+   },
+   "instance": 8,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 57.17659938065612,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.30103304008891,
+    "ph1": 47.56083984574327,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.34354097525681,
+    "ph1": 47.56083984574327,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.5442979316703,
+    "ph1": 47.56083984574327,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.4329804059492,
+    "ph1": 17.86787698454679,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.19700087481515,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.2309579710247
+   },
+   "instance": 8,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 65.6788049890923,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.42181611503763,
+    "ph1": 56.381513933431506,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.40266666884837,
+    "ph1": 48.791768153618634,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.92372443366693,
+    "ph1": 45.917413804109756,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.89879216907799,
+    "ph1": 45.25222497976277,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.85726568662041,
+    "ph1": 31.101654891237505,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.44104075456643
+   },
+   "instance": 8,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 35.075395586568945,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 35.075395586568945,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 93.8275732060522,
+    "ph1": 35.075395586568945,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.329932013998,
+    "ph1": 35.075395586568945,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.57617678580901,
+    "ph1": 26.051396534339087,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.35632849903271,
+    "ph1": 26.051396534339087,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.9171528038154
+   },
+   "instance": 9,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 41.617544388406664,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.78486271664765,
+    "ph1": 41.057835375888736,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.06294090512978,
+    "ph1": 41.057835375888736,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.17189959565289,
+    "ph1": 41.617544388406664,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.88320074335712,
+    "ph1": 20.502844681186428,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.5642669994366,
+    "ph1": 26.051396534339087,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.89328699438269
+   },
+   "instance": 9,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 48.458661932480034,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.81473057622159,
+    "ph1": 47.47444039186682,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.07580236522342,
+    "ph1": 47.47444039186682,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.17772666967251,
+    "ph1": 46.73959918374941,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.52273538966456,
+    "ph1": 30.933439451293488,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 97.88928120555312,
+    "ph1": 42.811647409713345,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.01150424690768
+   },
+   "instance": 9,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 52.322751309056585,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 89.86793154435412,
+    "ph1": 52.322751309056585,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.86793154435412,
+    "ph1": 52.322751309056585,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.92074681528116,
+    "ph1": 52.322751309056585,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.06423650057417,
+    "ph1": 33.53556574421531,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.1831952165024,
+    "ph1": 33.53556574421531,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.79798790588565
+   },
+   "instance": 10,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 58.23511979966106,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 58.23511979966106,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.47864360058655,
+    "ph1": 58.23511979966106,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.97389504613709,
+    "ph1": 58.23511979966106,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.74652815258315,
+    "ph1": 27.995468142520032,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.99346242342703,
+    "ph1": 36.80604503949753,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.45169998210066
+   },
+   "instance": 10,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 61.03676332367737,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 61.03676332367737,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.27420769925685,
+    "ph1": 61.03676332367737,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.27420769925685,
+    "ph1": 61.03676332367737,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.56694148526768,
+    "ph1": 41.0111443921104,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.2278335230025,
+    "ph1": 36.80604503949753,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.52499012586122
+   },
+   "instance": 10,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 42.25389247813103,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.23436369324561,
+    "ph1": 42.25389247813103,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.23436369324561,
+    "ph1": 42.25389247813103,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.23436369324561,
+    "ph1": 42.25389247813103,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.88817800882069,
+    "ph1": 34.728785463650915,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 82.21253534667825,
+    "ph1": 34.728785463650915,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.56546343602173
+   },
+   "instance": 11,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 52.08432856479189,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 52.08432856479189,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.63765798781411,
+    "ph1": 52.08432856479189,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.37298760308319,
+    "ph1": 52.08432856479189,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.54929647535887,
+    "ph1": 18.619005772593102,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.93969166003501,
+    "ph1": 34.728785463650915,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.00801709710659
+   },
+   "instance": 11,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 52.89308063543622,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.88860023551831,
+    "ph1": 52.89308063543622,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.2843829725298,
+    "ph1": 52.89308063543622,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.49486708181867,
+    "ph1": 52.89308063543622,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.57513404614201,
+    "ph1": 29.255031764634413,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.84303823855994,
+    "ph1": 34.728785463650915,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.21139229085873
+   },
+   "instance": 11,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 44.022077946032496,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.64029768757297,
+    "ph1": 44.022077946032496,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.64029768757297,
+    "ph1": 44.022077946032496,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.68615508846905,
+    "ph1": 44.022077946032496,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.34744197204526,
+    "ph1": 13.060450322158456,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.50199737024103,
+    "ph1": 23.564038086830546,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.83255240384196
+   },
+   "instance": 12,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 52.8800937079917,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.3891833169184,
+    "ph1": 52.8800937079917,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.3891833169184,
+    "ph1": 52.8800937079917,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 99.3891833169184,
+    "ph1": 52.8800937079917,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.25743076777205,
+    "ph1": 13.060450322158456,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.69148392777424,
+    "ph1": 36.85017354951652,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.30371811266369
+   },
+   "instance": 12,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 56.95001585214025,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.71752707000581,
+    "ph1": 56.95001585214025,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.3966580850279,
+    "ph1": 56.95001585214025,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 99.3966580850279,
+    "ph1": 56.95001585214025,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.84616983763148,
+    "ph1": 25.945134153377236,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.83654132639084,
+    "ph1": 37.90590251204996,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.26943683258419
+   },
+   "instance": 12,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 18.418387815792126,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.32642126356373,
+    "ph1": 18.418387815792126,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.32642126356373,
+    "ph1": 18.418387815792126,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.32642126356373,
+    "ph1": 18.418387815792126,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.05552617677519,
+    "ph1": 17.68476937576602,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 82.503964885184,
+    "ph1": 14.83798713333405,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.22959368863475
+   },
+   "instance": 13,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 28.616267554120583,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 90.89264253187062,
+    "ph1": 28.616267554120583,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.89264253187062,
+    "ph1": 28.616267554120583,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.07015388021527,
+    "ph1": 28.616267554120583,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.87064477915595,
+    "ph1": 18.468346863996295,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.83386568277508,
+    "ph1": 14.83798713333405,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.57977978273331
+   },
+   "instance": 13,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 38.316333094333636,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.98320152310751,
+    "ph1": 31.30379886637224,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.8171843147176,
+    "ph1": 31.30379886637224,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.6012184295483,
+    "ph1": 38.316333094333636,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.41955555922426,
+    "ph1": 17.68476937576602,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 69.49938002440754,
+    "ph1": 21.947570330022202,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.07568124580271
+   },
+   "instance": 13,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 43.5867847897336,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.66152242931483,
+    "ph1": 43.5867847897336,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.66152242931483,
+    "ph1": 43.5867847897336,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.73550916876088,
+    "ph1": 43.5867847897336,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.9618912916281,
+    "ph1": 11.566140835222999,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.82291527240177,
+    "ph1": 36.00239231983785,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.77497893165891
+   },
+   "instance": 14,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.76151149397836,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.07044747988623,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.09893416717183,
+    "ph1": 36.74855041234654,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.11967688302221,
+    "ph1": 42.64739995898092,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.05709115793651
+   },
+   "instance": 14,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 49.27689389739284,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.70834252087191,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.7852589704228,
+    "ph1": 50.02973107972482,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.3970273963192,
+    "ph1": 50.86591649778302,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.48144031887792,
+    "ph1": 11.566140835222999,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.55549603749876,
+    "ph1": 43.7059790164764,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.12758308333285
+   },
+   "instance": 14,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 33.60389781163623,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 86.74801745795466,
+    "ph1": 32.612266278070116,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.74801745795466,
+    "ph1": 32.612266278070116,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.94182025843891,
+    "ph1": 21.833066751084544,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.91941106492095,
+    "ph1": 20.661600563947264,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 82.79388286572274,
+    "ph1": 32.612266278070116,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.08922534507697
+   },
+   "instance": 15,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.28919600071915,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.55059305377485,
+    "ph1": 44.28919600071915,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.55059305377485,
+    "ph1": 44.28919600071915,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.3540467953078,
+    "ph1": 36.421347454859934,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.84444862981503,
+    "ph1": 35.03999165736279,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.1086087382612,
+    "ph1": 35.03999165736279,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.09171017354414
+   },
+   "instance": 15,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.808821299661126,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.1030115619612,
+    "ph1": 44.28919600071915,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.17032923989515,
+    "ph1": 44.28919600071915,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.2546314757439,
+    "ph1": 44.808821299661126,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.03325299384007,
+    "ph1": 20.661600563947264,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.19557348704687,
+    "ph1": 41.57029448959688,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 93.20598030119798
+   },
+   "instance": 15,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 40.18199589506792,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 93.67875963238117,
+    "ph1": 40.18199589506792,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 93.67875963238117,
+    "ph1": 40.18199589506792,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.31135295932714,
+    "ph1": 40.18199589506792,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.45586074994284,
+    "ph1": 35.734675322743286,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.21218556516352,
+    "ph1": 20.86710165225404,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.97892495015203
+   },
+   "instance": 16,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 46.257427081126814,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.42758926527982,
+    "ph1": 46.257427081126814,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.42758926527982,
+    "ph1": 46.257427081126814,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.68581436512417,
+    "ph1": 46.257427081126814,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 97.04101852449602,
+    "ph1": 40.191912540595354,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.90504717638828,
+    "ph1": 40.15885652492665,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.1777068924943
+   },
+   "instance": 16,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 50.70407117103823,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 50.70407117103823,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.75154675420508,
+    "ph1": 50.70407117103823,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.5955884708322,
+    "ph1": 44.941523374511604,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 99.12379101261081,
+    "ph1": 50.70407117103823,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.77521813036921,
+    "ph1": 50.70407117103823,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.1631219062058
+   },
+   "instance": 16,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 18.463577604157102,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 91.74843322741648,
+    "ph1": 40.91898666233174,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.74843322741648,
+    "ph1": 40.91898666233174,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 83.2914502747452,
+    "ph1": 21.06011229717544,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 78.39956395539505,
+    "ph1": 34.36264208389022,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 76.26754906268697,
+    "ph1": 34.36264208389022,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.27113568995233
+   },
+   "instance": 17,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 50.17170320190798,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.73818292224696,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 88.6019119413196,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.02118566371952,
+    "ph1": 34.82836387593988,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 78.83235352179878,
+    "ph1": 20.292717638327186,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.89458548954686,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.48518060355096
+   },
+   "instance": 17,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 60.87270361578434,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 94.46228705570779,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.68410111420626,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.33474309030038,
+    "ph1": 43.65117557184147,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.66931041412347,
+    "ph1": 34.36264208389022,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.40453436699174,
+    "ph1": 42.291761422109204,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.6505962865106
+   },
+   "instance": 17,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 28.08469340540933,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.3055757695302,
+    "ph1": 39.16040300714984,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 87.50377525654187,
+    "ph1": 39.16040300714984,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.6206827832101,
+    "ph1": 37.34435807349085,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.14073330014942,
+    "ph1": 14.655086694845103,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.170577534298,
+    "ph1": 27.720897132902046,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.30438794555265
+   },
+   "instance": 18,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 53.17653218305286,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 53.17653218305286,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.87230513477905,
+    "ph1": 46.46017910975008,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.40201935971811,
+    "ph1": 46.496384071721515,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.80659824896468,
+    "ph1": 30.785683664142336,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.59116709175169,
+    "ph1": 30.785683664142336,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.46468328802257
+   },
+   "instance": 18,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 70.21731583872655,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.88984462910288,
+    "ph1": 70.21731583872655,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.83327819472534,
+    "ph1": 56.03435199917835,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.83327819472534,
+    "ph1": 56.03435199917835,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.06168177684329,
+    "ph1": 14.655086694845103,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.75170578523388,
+    "ph1": 30.785683664142336,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.5133167203136
+   },
+   "instance": 18,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 29.497106712571835,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.0945173026065,
+    "ph1": 33.907216968829424,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.0945173026065,
+    "ph1": 33.907216968829424,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.19703323300661,
+    "ph1": 29.497106712571835,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.77655936848157,
+    "ph1": 33.907216968829424,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 76.74256373646413,
+    "ph1": 25.08018159123301,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.0808242675476
+   },
+   "instance": 19,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 45.53300889393526,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.76814505929124,
+    "ph1": 42.052337948860874,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.29869331471787,
+    "ph1": 42.052337948860874,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.36073442257282,
+    "ph1": 45.53300889393526,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.75448231297767,
+    "ph1": 32.774318693588555,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 81.91827031163433,
+    "ph1": 25.08018159123301,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.8781868019037
+   },
+   "instance": 19,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 49.99290958885287,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.98778266545749,
+    "ph1": 49.99290958885287,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.80241227682735,
+    "ph1": 49.99290958885287,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.80241227682735,
+    "ph1": 49.99290958885287,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.83450642914754,
+    "ph1": 33.907216968829424,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.57516572603332,
+    "ph1": 36.3018667894379,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.63429685654457
+   },
+   "instance": 19,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 34.75609517640591,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 90.28985185960077,
+    "ph1": 34.75609517640591,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.28985185960077,
+    "ph1": 34.75609517640591,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.8747347132075,
+    "ph1": 34.75609517640591,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 78.6460221304656,
+    "ph1": 17.665884501656762,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.50587174869213,
+    "ph1": 18.51671404748899,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 74.77617555728234
+   },
+   "instance": 20,
+   "B": 3.0,
+   "zones": 14,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.941578842566166,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 44.941578842566166,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.49694210900269,
+    "ph1": 44.941578842566166,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.39225627751883,
+    "ph1": 44.941578842566166,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.16026950048911,
+    "ph1": 20.708417096142533,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.26137240380302,
+    "ph1": 20.708417096142533,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.17585706995023
+   },
+   "instance": 20,
+   "B": 4.0,
+   "zones": 14,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 48.24148069517613,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.73230167037066,
+    "ph1": 47.378224054018816,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.2814492605748,
+    "ph1": 47.378224054018816,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.58186936795076,
+    "ph1": 48.24148069517613,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.2577922325368,
+    "ph1": 17.665884501656762,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.10063090581431,
+    "ph1": 23.83046071978327,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.17372336680555
+   },
+   "instance": 20,
+   "B": 5.0,
+   "zones": 14,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 0.0,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 75.37088315721837,
+    "ph1": 13.607147359579159,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 75.37088315721837,
+    "ph1": 13.607147359579159,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 84.95453594468671,
+    "ph1": 13.252045591098916,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.86837171087248,
+    "ph1": 13.3723554407984,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 68.66649186721087,
+    "ph1": 13.3723554407984,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 72.70207400760424
+   },
+   "instance": 21,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 25.16278872589237,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.34478406772422,
+    "ph1": 23.082902171595542,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 75.39519100822184,
+    "ph1": 23.082902171595542,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 77.1376989011937,
+    "ph1": 23.082902171595542,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.98230641260398,
+    "ph1": 15.15954958914005,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 75.37845124879114,
+    "ph1": 15.15954958914005,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 75.91811736274855
+   },
+   "instance": 21,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 33.19833519608322,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.05565611491016,
+    "ph1": 33.19833519608322,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 83.44033827569767,
+    "ph1": 24.140145029000916,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 82.45799597271832,
+    "ph1": 16.444017926911005,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.18230741848168,
+    "ph1": 12.80491348596616,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.31897766458253,
+    "ph1": 15.15954958914005,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 80.23684344139471
+   },
+   "instance": 21,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.51411064818645,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 87.09234753193162,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 99.49102280459398,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.27082648453003,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 78.17891940951512
+   },
+   "instance": 22,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.63507963481961,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.89379452567131,
+    "ph1": 46.58921284971738,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.29108136578127,
+    "ph1": 46.58921284971738,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 87.48765259312766,
+    "ph1": 37.24655205035654,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.60429587167232,
+    "ph1": 27.058728851039813,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.13036813118049,
+    "ph1": 38.51252333091949,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.88470839972759
+   },
+   "instance": 22,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 58.273670787649024,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.97385805302015,
+    "ph1": 58.13305628542806,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.59864008682955,
+    "ph1": 48.77655192251536,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.25991213970278,
+    "ph1": 52.333457634973335,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.25541634161749,
+    "ph1": 45.87021316558621,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.83809132751038,
+    "ph1": 48.77655192251536,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.50179323002813
+   },
+   "instance": 22,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.860974963594984,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 90.33490554708523,
+    "ph1": 39.74669064646102,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.33490554708523,
+    "ph1": 39.74669064646102,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.3186853067654,
+    "ph1": 44.860974963594984,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.46049583776949,
+    "ph1": 23.309855786174623,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.19785724668604,
+    "ph1": 23.309855786174623,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.38542406076866
+   },
+   "instance": 23,
+   "B": 3.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 56.19654625591704,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.85698276073566,
+    "ph1": 56.19654625591704,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.86948544999098,
+    "ph1": 56.19654625591704,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.89480073636311,
+    "ph1": 56.19654625591704,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.96785903126225,
+    "ph1": 23.309855786174623,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.53001690482412,
+    "ph1": 41.96145530069951,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.48729263533582
+   },
+   "instance": 23,
+   "B": 4.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 57.10350861331546,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.0495773740414,
+    "ph1": 57.7913670863007,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.09571297773707,
+    "ph1": 57.7913670863007,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.09571297773707,
+    "ph1": 57.7913670863007,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.0531734167932,
+    "ph1": 41.96145530069951,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 97.34201288790031,
+    "ph1": 57.7913670863007,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.45225405990932
+   },
+   "instance": 23,
+   "B": 5.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 31.143216723699943,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.16482792534607,
+    "ph1": 27.106376379543956,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 85.57531869109157,
+    "ph1": 27.106376379543956,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.23961493856886,
+    "ph1": 27.353856411470737,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.00102709520571,
+    "ph1": 27.106376379543956,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.12065189831515,
+    "ph1": 27.106376379543956,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.48826372995121
+   },
+   "instance": 24,
+   "B": 3.0,
+   "zones": 14,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 43.87224927338697,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.91839177586033,
+    "ph1": 43.87224927338697,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.0769497624228,
+    "ph1": 34.07981363269882,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 86.08238679419892,
+    "ph1": 34.07981363269882,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.56536887049121,
+    "ph1": 20.327742666915274,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.11073568058754,
+    "ph1": 27.106376379543956,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.80604433716017
+   },
+   "instance": 24,
+   "B": 4.0,
+   "zones": 14,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 49.49691705348147,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.9947482381618,
+    "ph1": 49.49691705348147,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.65565983808027,
+    "ph1": 38.59152882292685,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.66091159991848,
+    "ph1": 38.59152882292685,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.71559914551773,
+    "ph1": 31.09244325129379,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 93.58225956337971,
+    "ph1": 32.89150839257911,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.21561174174174
+   },
+   "instance": 24,
+   "B": 5.0,
+   "zones": 14,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 29.25733019698043,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.72046260677219,
+    "ph1": 26.515346160377756,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.5875766704165,
+    "ph1": 26.515346160377756,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 81.41889350181299,
+    "ph1": 26.515346160377756,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.14929445336406,
+    "ph1": 16.01579541810668,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.86036520000812,
+    "ph1": 16.01579541810668,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 80.61849131819945
+   },
+   "instance": 25,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 47.21155106802176,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 93.40103827699494,
+    "ph1": 28.169247407829246,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 85.09779696184218,
+    "ph1": 28.169247407829246,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 85.29564652612143,
+    "ph1": 25.794218606312853,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.5543004342258,
+    "ph1": 16.01579541810668,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.78873391041576,
+    "ph1": 28.169247407829246,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.30266992074358
+   },
+   "instance": 25,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 52.569718701911455,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.6086090514349,
+    "ph1": 44.115567109136705,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.11605560710012,
+    "ph1": 33.78285612796397,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 87.95759798091943,
+    "ph1": 32.88543415588808,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.00378839485518,
+    "ph1": 37.56168046141919,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.82106421617448,
+    "ph1": 33.78285612796397,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.97667620939936
+   },
+   "instance": 25,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 22.070224560743405,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.33690766586507,
+    "ph1": 23.116112960711384,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.33690766586507,
+    "ph1": 23.116112960711384,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.33690766586507,
+    "ph1": 23.116112960711384,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.71508512993093,
+    "ph1": 15.49423685081325,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 78.06912127409298,
+    "ph1": 15.49423685081325,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.46356561922404
+   },
+   "instance": 26,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 26.570942880939924,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.90156425470558,
+    "ph1": 26.570942880939924,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.40871819792343,
+    "ph1": 26.570942880939924,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.49963079675295,
+    "ph1": 26.570942880939924,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.06205803634226,
+    "ph1": 13.295101105770575,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.98761007617318,
+    "ph1": 20.787618545046907,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 91.784931144373
+   },
+   "instance": 26,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 29.847187832395758,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.611799373436,
+    "ph1": 29.275357756162904,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.611799373436,
+    "ph1": 29.275357756162904,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.21844808895467,
+    "ph1": 17.5289107242273,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.90122463372839,
+    "ph1": 15.49423685081325,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.28708463786883,
+    "ph1": 20.787618545046907,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 91.56917570821615
+   },
+   "instance": 26,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 53.17837229918289,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.77365571888224,
+    "ph1": 53.17837229918289,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.77365571888224,
+    "ph1": 53.17837229918289,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.77365571888224,
+    "ph1": 53.17837229918289,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.49057654049402,
+    "ph1": 36.703562440642614,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.44667394011402,
+    "ph1": 36.703562440642614,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.78902047291186
+   },
+   "instance": 27,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 59.06766372559118,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.06001787122936,
+    "ph1": 59.06766372559118,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.20033903411706,
+    "ph1": 59.06766372559118,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.15118992367171,
+    "ph1": 59.06766372559118,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.3646954047572,
+    "ph1": 40.15864159684553,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.28153942209221,
+    "ph1": 40.15864159684553,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.88172338068367
+   },
+   "instance": 27,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 61.54367182414639,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.74268488276161,
+    "ph1": 61.54367182414639,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 93.03315345945641,
+    "ph1": 61.54367182414639,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.03315345945641,
+    "ph1": 61.54367182414639,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.6979811690345,
+    "ph1": 36.703562440642614,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.9172231767815,
+    "ph1": 40.15864159684553,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.66698629005452
+   },
+   "instance": 27,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 27.86398060184966,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.28025823838662,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.08577671493008,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.79771970479004,
+    "ph1": 32.506550434793986,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.25906115627774,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 87.83872600825455,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.89220075561994
+   },
+   "instance": 28,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 41.091301645223204,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.6037330612125,
+    "ph1": 39.188278729652495,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.95442061785232,
+    "ph1": 39.188278729652495,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.9535685594565,
+    "ph1": 44.56909365235847,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.3182108824356,
+    "ph1": 14.718749126708303,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.00974137729996,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.01950299423405
+   },
+   "instance": 28,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 54.721215120103366,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.54585439326425,
+    "ph1": 52.13710509803583,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.46548194968464,
+    "ph1": 52.13710509803583,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.34089691326015,
+    "ph1": 52.13710509803583,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.29302274451777,
+    "ph1": 43.066496647254574,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.03450920486952,
+    "ph1": 33.94542745327599,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.36557489584666
+   },
+   "instance": 28,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 27.013060246283832,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 66.64186348172747,
+    "ph1": 25.789137365626726,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 66.64186348172747,
+    "ph1": 25.789137365626726,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 67.54555068575281,
+    "ph1": 27.013060246283832,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 77.95176368655471,
+    "ph1": 25.789137365626726,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 76.67009975305523,
+    "ph1": 25.789137365626726,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 66.38665301958312
+   },
+   "instance": 29,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 29.970641696109773,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.32974207097179,
+    "ph1": 30.58155175468392,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 74.3452382943091,
+    "ph1": 30.58155175468392,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 74.61365339175228,
+    "ph1": 30.58155175468392,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.22610909497426,
+    "ph1": 30.58155175468392,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.43409032213974,
+    "ph1": 30.58155175468392,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 77.08474670749118
+   },
+   "instance": 29,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 45.36576680418947,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 45.36576680418947,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 87.37741011951884,
+    "ph1": 31.922101415728967,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 87.30822731072445,
+    "ph1": 36.594580818933245,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.9356590302399,
+    "ph1": 25.789137365626726,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.7465734796097,
+    "ph1": 31.922101415728967,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.21629407538573
+   },
+   "instance": 29,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 28.071381526581686,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 91.65462387356797,
+    "ph1": 28.071381526581686,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.65462387356797,
+    "ph1": 28.071381526581686,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.92330285732852,
+    "ph1": 28.071381526581686,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.63505320208967,
+    "ph1": 12.583355230500736,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 65.50289066433328,
+    "ph1": 25.79641597230993,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 74.73952389596344
+   },
+   "instance": 30,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 39.68159940112033,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.57557532285557,
+    "ph1": 39.68159940112033,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 88.76304052015784,
+    "ph1": 39.68159940112033,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.84968216794661,
+    "ph1": 39.68159940112033,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.7066933242827,
+    "ph1": 29.86296389776287,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 70.1599168700217,
+    "ph1": 29.86296389776287,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.74372560763383
+   },
+   "instance": 30,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 45.928435205424485,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 45.928435205424485,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.0155651843535,
+    "ph1": 45.928435205424485,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.52083402945524,
+    "ph1": 45.928435205424485,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 92.47481924427053,
+    "ph1": 12.583355230500736,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 80.86620394761647,
+    "ph1": 29.86296389776287,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.42237261069634
+   },
+   "instance": 30,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 17
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 23.631010903808345,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 91.01298521080454,
+    "ph1": 23.631010903808345,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 91.01298521080454,
+    "ph1": 23.631010903808345,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.01298521080454,
+    "ph1": 23.631010903808345,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.39193966053107,
+    "ph1": 14.915590710913126,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.92350168081236,
+    "ph1": 11.666931058102742,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 77.14347892252107
+   },
+   "instance": 31,
+   "B": 3.0,
+   "zones": 14,
+   "edges": 18
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 28.107565125781612,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.66418883896243,
+    "ph1": 28.107565125781612,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.64040187560232,
+    "ph1": 28.107565125781612,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 85.16874574648573,
+    "ph1": 28.107565125781612,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.69624541865983,
+    "ph1": 19.045027931412946,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.31356580318061,
+    "ph1": 19.045027931412946,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.29693898569006
+   },
+   "instance": 31,
+   "B": 4.0,
+   "zones": 14,
+   "edges": 18
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 25.86738929802419,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.40163455192172,
+    "ph1": 30.119169023627563,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.66849798302579,
+    "ph1": 30.119169023627563,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.66849798302579,
+    "ph1": 30.119169023627563,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.05429686116186,
+    "ph1": 14.915590710913126,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.86862603816269,
+    "ph1": 26.962767600183913,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.24086416277089
+   },
+   "instance": 31,
+   "B": 5.0,
+   "zones": 14,
+   "edges": 18
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 61.14272713408117,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.28082712614632,
+    "ph1": 73.18657126746562,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.28082712614632,
+    "ph1": 73.18657126746562,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 98.28082712614632,
+    "ph1": 73.18657126746562,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.39557993406729,
+    "ph1": 68.53377994026438,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.31189966773883,
+    "ph1": 62.90149522259895,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.92005120541599
+   },
+   "instance": 32,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 80.16974803496493,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.7458510670793,
+    "ph1": 80.16974803496493,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.5563967747381,
+    "ph1": 80.16974803496493,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.40352402231687,
+    "ph1": 80.16974803496493,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.03278560615354,
+    "ph1": 69.2450561199685,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.55008239620324,
+    "ph1": 69.2450561199685,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.06499941380389
+   },
+   "instance": 32,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 80.70678123288192,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 80.70678123288192,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.853278355832,
+    "ph1": 80.70678123288192,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.853278355832,
+    "ph1": 80.70678123288192,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.59773733070767,
+    "ph1": 68.53377994026438,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 97.64979166040497,
+    "ph1": 71.94996954092318,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 91.37222402538166
+   },
+   "instance": 32,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 19.786985996689438,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 89.3170351242874,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.3170351242874,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.3170351242874,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.23535037314626,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.4121690703369,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 80.00863782538674
+   },
+   "instance": 33,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 57.39589016002209,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 57.39589016002209,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 93.60825950989204,
+    "ph1": 57.39589016002209,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.97150619442677,
+    "ph1": 57.39589016002209,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.43827502888183,
+    "ph1": 24.5857121100518,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.8447717248605,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.921565252128
+   },
+   "instance": 33,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 60.22700475335133,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.48058352557051,
+    "ph1": 59.91330370240002,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 95.5168252169195,
+    "ph1": 59.91330370240002,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.5168252169195,
+    "ph1": 59.91330370240002,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 97.6290785193253,
+    "ph1": 48.06983776492783,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.35500901007673,
+    "ph1": 49.08709393335971,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.77742783439392
+   },
+   "instance": 33,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 40.62987166692195,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 84.39490073141427,
+    "ph1": 40.62987166692195,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.39490073141427,
+    "ph1": 40.62987166692195,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 85.13992215107424,
+    "ph1": 40.62987166692195,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 98.88298494350164,
+    "ph1": 39.260964142981585,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.12403048997643,
+    "ph1": 39.5265925537605,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.57480804501299
+   },
+   "instance": 34,
+   "B": 3.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 38.7713364117355,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.58494579520779,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 85.70006543015805,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 83.11541907470972,
+    "ph1": 36.4908818940869,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 98.45311977406837,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.8802043120138,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.4291260435243
+   },
+   "instance": 34,
+   "B": 4.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 55.33610150571029,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.58589243288877,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 81.45362322507451,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 85.66723428162035,
+    "ph1": 41.121203752244995,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.53626853865569,
+    "ph1": 35.08249527201755,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.5288364824193,
+    "ph1": 43.9265472298193,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.86922674350137
+   },
+   "instance": 34,
+   "B": 5.0,
+   "zones": 14,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 39.131496091742086,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.91273729754866,
+    "ph1": 39.131496091742086,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.91273729754866,
+    "ph1": 39.131496091742086,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.91273729754866,
+    "ph1": 39.131496091742086,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.93691768208411,
+    "ph1": 28.483407540902544,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.11121574446435,
+    "ph1": 28.483407540902544,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.38245158178518
+   },
+   "instance": 35,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.34322011932261,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.40137547772032,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.23068199495802,
+    "ph1": 31.230281397304395,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.68604620962195,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.29253933648792,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.42759660904791
+   },
+   "instance": 35,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 48.77794510854697,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.51178978246102,
+    "ph1": 48.16943191499364,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.44928908302023,
+    "ph1": 48.16943191499364,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.39888640652237,
+    "ph1": 47.59041038019482,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.2582696612759,
+    "ph1": 28.483407540902544,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.98345708916544,
+    "ph1": 42.159822028167575,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.44659229721402
+   },
+   "instance": 35,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 54.15216657886318,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.2558057335668,
+    "ph1": 54.15216657886318,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.20859269943801,
+    "ph1": 30.13628002418082,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 86.31362012168135,
+    "ph1": 36.53998122632476,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.62732975353691,
+    "ph1": 20.12359612408688,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.30903402218576,
+    "ph1": 20.12359612408688,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.28239112094403
+   },
+   "instance": 36,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 59.8104984022253,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.35353824434836,
+    "ph1": 59.8104984022253,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.82959528523158,
+    "ph1": 37.763783792202375,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 91.03323316893636,
+    "ph1": 46.73962891696696,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.56001249219412,
+    "ph1": 20.12359612408688,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.31046856110954,
+    "ph1": 37.763783792202375,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 87.0608501641404
+   },
+   "instance": 36,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 67.98927601473329,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.93287081500641,
+    "ph1": 67.98927601473329,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 90.77988199965706,
+    "ph1": 50.56308500424493,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.16663317412336,
+    "ph1": 51.954625602574055,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.11832153939932,
+    "ph1": 65.87989438778811,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 95.22438825368592,
+    "ph1": 44.99134492642659,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.04964456959948
+   },
+   "instance": 36,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 11
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 28.25560449997365,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 93.01052033406464,
+    "ph1": 21.556478451570005,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 82.29917149725746,
+    "ph1": 21.556478451570005,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.65180223691662,
+    "ph1": 22.71825049324509,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 73.68016165852582,
+    "ph1": 21.556478451570005,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.04006530727249,
+    "ph1": 11.258153375966037,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.72031775958547
+   },
+   "instance": 37,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 36.77284681567454,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 36.77284681567454,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.68288128977866,
+    "ph1": 25.797602882814637,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.97930550937548,
+    "ph1": 34.95511971744071,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 84.18263281167019,
+    "ph1": 21.556478451570005,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 74.6214237257572,
+    "ph1": 16.76291541285794,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.37847675882836
+   },
+   "instance": 37,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 46.74330652293748,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.814843967623,
+    "ph1": 40.87635278862924,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 94.63937040656648,
+    "ph1": 41.96944516487781,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.15435852557043,
+    "ph1": 46.74330652293748,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.09995110575565,
+    "ph1": 22.245095682836034,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 83.43543668927866,
+    "ph1": 17.353602720657705,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.17453705190414
+   },
+   "instance": 37,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.98523569877071,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.98523569877071,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 100.0,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 48.773744924897144,
+    "ph1": 17.260386985131966,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.55843519901634,
+    "ph1": 10.536485296847452,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 66.8176787524777
+   },
+   "instance": 38,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 56.453093318667015,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.09143196432697,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 98.09143196432697,
+    "ph1": 45.95962967920368,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 100.0,
+    "ph1": 56.453093318667015,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 61.77693593382732,
+    "ph1": 17.260386985131966,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 70.37483769663586,
+    "ph1": 10.536485296847452,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 71.64934052401597
+   },
+   "instance": 38,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 63.266895405755804,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.8031988762651,
+    "ph1": 50.74620106920325,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 97.8031988762651,
+    "ph1": 50.74620106920325,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 99.9992923480396,
+    "ph1": 63.266895405755804,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 70.59039016746527,
+    "ph1": 17.260386985131966,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 79.92431559741794,
+    "ph1": 18.448857980916493,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.36074429407063
+   },
+   "instance": 38,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 15.949417799868987,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.49156591156466,
+    "ph1": 36.591053251890166,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.49156591156466,
+    "ph1": 36.591053251890166,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 96.49156591156466,
+    "ph1": 36.591053251890166,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.24417735473534,
+    "ph1": 22.148511503072744,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.3382869220978,
+    "ph1": 22.148511503072744,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 85.87108728439256
+   },
+   "instance": 39,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 51.797899066532366,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.85595492967471,
+    "ph1": 51.797899066532366,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.78680819045033,
+    "ph1": 40.49720163141625,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.44607498873705,
+    "ph1": 40.49720163141625,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.82904501021541,
+    "ph1": 18.473900558701224,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 87.01047114329067,
+    "ph1": 22.148511503072744,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.26293782397909
+   },
+   "instance": 39,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 56.139868427526444,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.03826130123426,
+    "ph1": 53.236651307082994,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.91730771111104,
+    "ph1": 47.99295813305341,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.91730771111104,
+    "ph1": 47.99295813305341,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 97.51513257551439,
+    "ph1": 53.236651307082994,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.67645362716183,
+    "ph1": 22.148511503072744,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.16716851616883
+   },
+   "instance": 39,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 13.586852871317776,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 85.58727308148694,
+    "ph1": 21.630584308550254,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 85.58727308148694,
+    "ph1": 21.630584308550254,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.43595996191041,
+    "ph1": 28.669454317375333,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.32992571119622,
+    "ph1": 16.023693612366515,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.36447282439119,
+    "ph1": 21.630584308550254,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.2372099514622
+   },
+   "instance": 40,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 37.43604063041973,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 92.96287966269139,
+    "ph1": 27.927430165723216,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.53161779131585,
+    "ph1": 27.927430165723216,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 92.94589663166377,
+    "ph1": 26.89256137701489,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.65994299231151,
+    "ph1": 16.023693612366515,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.19780173170399,
+    "ph1": 21.630584308550254,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 88.32063708322855
+   },
+   "instance": 40,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 43.264419043828774,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.29169833980569,
+    "ph1": 43.264419043828774,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.24054176938891,
+    "ph1": 35.98967767611142,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 97.09196684261127,
+    "ph1": 37.226648225064636,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 95.3155023099172,
+    "ph1": 27.927430165723216,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.73334973982594,
+    "ph1": 27.927430165723216,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 92.26155012367214
+   },
+   "instance": 40,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 93.87502452732788,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 84.65153130009568,
+    "ph1": 24.678966460096078,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.12302224003022,
+    "ph1": 26.276015689769793,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 78.31312465427003
+   },
+   "instance": 41,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 48.14987503448337,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.50253089276312,
+    "ph1": 48.99366717898127,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.1247331203667,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 84.55443712736789,
+    "ph1": 38.33337526771922,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 83.05901566494951,
+    "ph1": 24.678966460096078,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 92.983179875951,
+    "ph1": 26.276015689769793,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 75.24973954273106
+   },
+   "instance": 41,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 58.85592085625399,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.95136348633851,
+    "ph1": 58.85592085625399,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.37050868262932,
+    "ph1": 40.753572006198766,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 89.94677035522392,
+    "ph1": 40.26282515177231,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.58862731293137,
+    "ph1": 26.276015689769793,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.78744521555996,
+    "ph1": 39.68231720917048,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.62627707581878
+   },
+   "instance": 41,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 37.37541185388875,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 82.71080833888323,
+    "ph1": 37.37541185388875,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 82.71080833888323,
+    "ph1": 37.37541185388875,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 82.79348842226813,
+    "ph1": 37.37541185388875,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 87.60087330104906,
+    "ph1": 20.7281774925159,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 69.25910849047523,
+    "ph1": 20.7281774925159,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 73.0348145891636
+   },
+   "instance": 42,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 88.44472846906429,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 88.44472846906429,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.44472846906429,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.49858661615475,
+    "ph1": 20.7281774925159,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 80.88605954876691,
+    "ph1": 20.7281774925159,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 84.96639760772132
+   },
+   "instance": 42,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 47.2066679802443,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.45922402065584,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.12662177703773,
+    "ph1": 41.992136431218086,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 90.6088114026954,
+    "ph1": 30.92026864749091,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.24117024125447,
+    "ph1": 16.428624410170016,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.65956845288629,
+    "ph1": 32.0131613695299,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.99223475556552
+   },
+   "instance": 42,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 16.096646139087273,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 88.54486532133147,
+    "ph1": 22.574885388444162,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 88.54486532133147,
+    "ph1": 22.574885388444162,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 72.2655604830241,
+    "ph1": 19.06612750043382,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 81.6093316456754,
+    "ph1": 19.034511823409186,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.49806021662761,
+    "ph1": 22.574885388444162,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 71.53835884773949
+   },
+   "instance": 43,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 34.59530938198522,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.45972843605246,
+    "ph1": 32.792569841196794,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 80.97533107824265,
+    "ph1": 32.792569841196794,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 80.97533107824265,
+    "ph1": 32.792569841196794,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 82.52998332058576,
+    "ph1": 19.034511823409186,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 80.72156394902993,
+    "ph1": 22.574885388444162,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 75.58585343941894
+   },
+   "instance": 43,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 44.072224261924575,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 44.072224261924575,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 86.4106277582009,
+    "ph1": 34.91548394434404,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 86.46924130111404,
+    "ph1": 35.34541428367056,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.51537125963235,
+    "ph1": 21.82271446520193,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.76986413379865,
+    "ph1": 25.19397856281203,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.18827130552775
+   },
+   "instance": 43,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 0.0,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 85.9407541751864,
+    "ph1": 28.786005596403097,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 85.9407541751864,
+    "ph1": 28.786005596403097,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.53409295096591,
+    "ph1": 28.786005596403097,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.71289181145232,
+    "ph1": 21.913864593600795,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.51850001661519,
+    "ph1": 21.913864593600795,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.19844569399275
+   },
+   "instance": 44,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 32.89088461327474,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 98.72594969143611,
+    "ph1": 32.286043414382874,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 82.2276796236129,
+    "ph1": 32.286043414382874,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 82.62134662499442,
+    "ph1": 32.89088461327474,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 96.55380855684903,
+    "ph1": 30.73900167593157,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 88.25409935388134,
+    "ph1": 30.73900167593157,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 79.31610025628719
+   },
+   "instance": 44,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 37.014490187056914,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.62142928352627,
+    "ph1": 35.849967863715094,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 77.88001782183404,
+    "ph1": 35.849967863715094,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 88.4586299868221,
+    "ph1": 33.45145118645003,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 94.94532366246384,
+    "ph1": 21.375948281602852,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 89.38380219584273,
+    "ph1": 30.73900167593157,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 83.58748879365372
+   },
+   "instance": 44,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 16
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 0.0,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 76.28101085464816,
+    "ph1": 18.579513445542574,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 76.28101085464816,
+    "ph1": 18.579513445542574,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 76.28101085464816,
+    "ph1": 18.579513445542574,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 80.37250332261893,
+    "ph1": 10.926159536416282,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 54.340856445148134,
+    "ph1": 10.926159536416282,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 73.15029800874215
+   },
+   "instance": 45,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 9.480764271640364,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 73.98269311060736,
+    "ph1": 25.92916860179776,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 73.98269311060736,
+    "ph1": 25.92916860179776,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 78.01305617794127,
+    "ph1": 20.366319595525376,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 83.89901059331447,
+    "ph1": 13.808427683680467,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 78.59825184904271,
+    "ph1": 13.808427683680467,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 74.32815458911203
+   },
+   "instance": 45,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 45.58545475081597,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.00000000000001,
+    "ph1": 45.58545475081597,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 79.53452968942098,
+    "ph1": 31.310169600772404,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 78.57681289038818,
+    "ph1": 26.187156101907085,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.80171520335747,
+    "ph1": 10.926159536416282,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 78.40576828661281,
+    "ph1": 13.808427683680467,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 78.42416473102536
+   },
+   "instance": 45,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 12.24397999694537,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 64.87912268283061,
+    "ph1": 20.245174394193235,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 64.87912268283061,
+    "ph1": 20.245174394193235,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 74.76684247188965,
+    "ph1": 20.817039722532307,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 80.20111610390428,
+    "ph1": 13.892595905611472,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 77.45178121646917,
+    "ph1": 16.485338743393182,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 66.09724498542457
+   },
+   "instance": 46,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 46.9491540041192,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 46.9491540041192,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 68.35145779459486,
+    "ph1": 22.715577512607315,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 65.92966527266914,
+    "ph1": 11.916628472807506,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 86.87655338987476,
+    "ph1": 16.07558009415324,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 81.86991596050633,
+    "ph1": 21.86313742931743,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 70.70428999671029
+   },
+   "instance": 46,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 54.453327803299175,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 100.0,
+    "ph1": 54.453327803299175,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 78.06354120667437,
+    "ph1": 27.77678744290773,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 77.0928413770663,
+    "ph1": 22.696898419702745,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.47310701870484,
+    "ph1": 13.892595905611472,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 90.88164954780538,
+    "ph1": 24.050540601941265,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 76.94552353242793
+   },
+   "instance": 46,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 13
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 35.935352152865654,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 84.36558620225561,
+    "ph1": 35.935352152865654,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 84.36558620225561,
+    "ph1": 35.935352152865654,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 84.26740935298083,
+    "ph1": 35.935352152865654,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 85.0626396515751,
+    "ph1": 18.14602736303776,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 80.27949215152181,
+    "ph1": 16.468198294172925,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 78.2207080404832
+   },
+   "instance": 47,
+   "B": 3.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 36.65330216220296,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.82360856625658,
+    "ph1": 38.589021538886456,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 83.19305505709612,
+    "ph1": 38.589021538886456,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 83.14867824535898,
+    "ph1": 38.589021538886456,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.6254832107077,
+    "ph1": 19.52861514057506,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 81.78541355149471,
+    "ph1": 16.468198294172925,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 80.27836303506933
+   },
+   "instance": 47,
+   "B": 4.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 59.24077860572282,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 95.96369865114211,
+    "ph1": 40.685931390804974,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 89.26398396703344,
+    "ph1": 40.685931390804974,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 84.08495562368593,
+    "ph1": 40.685931390804974,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.85161395294783,
+    "ph1": 18.14602736303776,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 84.47702855435486,
+    "ph1": 22.776428432488473,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 81.91763123514812
+   },
+   "instance": 47,
+   "B": 5.0,
+   "zones": 12,
+   "edges": 14
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 15.225451390707038,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 80.65573817866773,
+    "ph1": 16.393121918662914,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 80.65573817866773,
+    "ph1": 16.393121918662914,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 80.29615876208555,
+    "ph1": 15.225451390707038,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.53265849432282,
+    "ph1": 14.676035196631362,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 65.37296140026733,
+    "ph1": 16.393121918662914,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 76.21136181564589
+   },
+   "instance": 48,
+   "B": 3.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 11.795118025294085,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 74.23899564532894,
+    "ph1": 19.54926597295065,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 74.23899564532894,
+    "ph1": 19.54926597295065,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 74.48272329466562,
+    "ph1": 24.095006181855787,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 88.97169773985604,
+    "ph1": 19.138958154830718,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 81.74667393027636,
+    "ph1": 19.138958154830718,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 74.63877027536488
+   },
+   "instance": 48,
+   "B": 4.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 99.99999999999999,
+    "ph1": 28.97815452858601,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.86935257322315,
+    "ph1": 28.97815452858601,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 83.67274785523398,
+    "ph1": 28.97815452858601,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 86.09512254716854,
+    "ph1": 28.97815452858601,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 91.2265699527828,
+    "ph1": 22.120228125773014,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 85.2370143228731,
+    "ph1": 22.120228125773014,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 82.22485879446076
+   },
+   "instance": 48,
+   "B": 5.0,
+   "zones": 13,
+   "edges": 15
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 41.535681634375756,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 99.15071025206942,
+    "ph1": 41.535681634375756,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 99.15071025206942,
+    "ph1": 41.535681634375756,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 99.21600105787236,
+    "ph1": 39.23440062515058,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 90.22592190079165,
+    "ph1": 20.957486868152564,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 86.30463681357091,
+    "ph1": 25.870163187510666,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 89.71383990890949
+   },
+   "instance": 49,
+   "B": 3.0,
+   "zones": 11,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 55.100205762211374,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 97.4025610936562,
+    "ph1": 49.982809128128046,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 96.53609630693803,
+    "ph1": 49.982809128128046,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 95.42520819898515,
+    "ph1": 55.100205762211374,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 93.3133447482104,
+    "ph1": 35.73219589868214,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 91.35795627916265,
+    "ph1": 35.73219589868214,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 86.96675045892628
+   },
+   "instance": 49,
+   "B": 4.0,
+   "zones": 11,
+   "edges": 12
+  },
+  {
+   "exact_optimum": {
+    "pct_opt": 100.0,
+    "ph1": 59.975949869225175,
+    "feasible": true
+   },
+   "prereq_aware_greedy": {
+    "pct_opt": 96.55351744381046,
+    "ph1": 52.37174265858923,
+    "feasible": true
+   },
+   "density_greedy": {
+    "pct_opt": 92.83675094586793,
+    "ph1": 52.37174265858923,
+    "feasible": true
+   },
+   "gain_only": {
+    "pct_opt": 94.35735269123744,
+    "ph1": 59.975949869225175,
+    "feasible": true
+   },
+   "roadmap_order": {
+    "pct_opt": 89.4176739206461,
+    "ph1": 20.957486868152564,
+    "feasible": true
+   },
+   "cost_only": {
+    "pct_opt": 94.90705937588406,
+    "ph1": 52.37174265858923,
+    "feasible": true
+   },
+   "random": {
+    "pct_opt": 90.48732776008289
+   },
+   "instance": 49,
+   "B": 5.0,
+   "zones": 11,
+   "edges": 12
+  }
+ ],
+ "scale_runs": [
+  {
+   "instance": 0,
+   "controls": 13,
+   "t_greedy": 0.2563211917877197,
+   "t_exact": 10.891570329666138,
+   "pct_opt": 97.87575289942221
+  },
+  {
+   "instance": 1,
+   "controls": 13,
+   "t_greedy": 0.2178630828857422,
+   "t_exact": 5.339550256729126,
+   "pct_opt": 98.40180456251865
+  },
+  {
+   "instance": 2,
+   "controls": 13,
+   "t_greedy": 0.21285343170166016,
+   "t_exact": 13.307852745056152,
+   "pct_opt": 94.868126533972
+  },
+  {
+   "instance": 3,
+   "controls": 13,
+   "t_greedy": 0.2517428398132324,
+   "t_exact": 13.40504789352417,
+   "pct_opt": 99.86913582245707
+  },
+  {
+   "instance": 0,
+   "controls": 15,
+   "t_greedy": 0.3674168586730957,
+   "t_exact": 54.34823775291443,
+   "pct_opt": 98.59928244507815
+  },
+  {
+   "instance": 1,
+   "controls": 15,
+   "t_greedy": 0.2156064510345459,
+   "t_exact": 25.028363943099976,
+   "pct_opt": 98.40382096792673
+  },
+  {
+   "instance": 2,
+   "controls": 15,
+   "t_greedy": 0.2846853733062744,
+   "t_exact": 42.238240003585815,
+   "pct_opt": 94.50930851663077
+  },
+  {
+   "instance": 3,
+   "controls": 15,
+   "t_greedy": 0.527240514755249,
+   "t_exact": 44.352036237716675,
+   "pct_opt": 99.88598753507503
+  },
+  {
+   "instance": 0,
+   "controls": 17,
+   "t_greedy": 0.27260684967041016,
+   "t_exact": 147.42933869361877,
+   "pct_opt": 98.58589505495642
+  },
+  {
+   "instance": 1,
+   "controls": 17,
+   "t_greedy": 0.22971129417419434,
+   "t_exact": 82.9917778968811,
+   "pct_opt": 99.23511148513981
+  },
+  {
+   "instance": 2,
+   "controls": 17,
+   "t_greedy": 0.21610093116760254,
+   "t_exact": 135.98182225227356,
+   "pct_opt": 92.48779227698095
+  },
+  {
+   "instance": 3,
+   "controls": 17,
+   "t_greedy": 0.3342435359954834,
+   "t_exact": 173.43803453445435,
+   "pct_opt": 98.22098317369063
+  }
+ ],
+ "bundle_fit": {
+  "random_topologies_B3.0": {
+   "no_fit": {
+    "n": 36,
+    "mean": 89.2,
+    "min": 64.9
+   },
+   "fit": {
+    "n": 14,
+    "mean": 97.3,
+    "min": 93.0
+   }
+  },
+  "random_topologies_B4.0": {
+   "no_fit": {
+    "n": 5,
+    "mean": 84.8,
+    "min": 74.0
+   },
+   "fit": {
+    "n": 45,
+    "mean": 97.9,
+    "min": 90.9
+   }
+  },
+  "random_topologies_B5.0": {
+   "no_fit": {
+    "n": 0,
+    "mean": null,
+    "min": null
+   },
+   "fit": {
+    "n": 50,
+    "mean": 98.8,
+    "min": 94.5
+   }
+  },
+  "perturbed_variants_B3.0": {
+   "no_fit": {
+    "n": 87,
+    "mean": 91.0,
+    "min": 81.4
+   },
+   "fit": {
+    "n": 13,
+    "mean": 97.7,
+    "min": 94.3
+   }
+  },
+  "perturbed_variants_B4.0": {
+   "no_fit": {
+    "n": 4,
+    "mean": 94.3,
+    "min": 91.1
+   },
+   "fit": {
+    "n": 96,
+    "mean": 97.0,
+    "min": 90.8
+   }
+  },
+  "perturbed_variants_B5.0": {
+   "no_fit": {
+    "n": 0,
+    "mean": null,
+    "min": null
+   },
+   "fit": {
+    "n": 100,
+    "mean": 97.7,
+    "min": 91.7
+   }
+  }
+ }
+}
