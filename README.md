@@ -1,9 +1,14 @@
 # Reproducibility Artifact - Air-Gap-Preserving Zero-Trust Defence-in-Depth Framework
 
-Anonymised reproducibility package for the paper *"Beyond the Perimeter: An Air-Gap-Preserving
+Reproducibility package for the paper *"Beyond the Perimeter: An Air-Gap-Preserving
 Zero-Trust Defence-in-Depth Framework for High-Assurance and Regulated Enterprises in Defence,
 Financial Services and Pharmaceuticals."* It contains the migration-scheduling model, the schedule
-comparison, and the scripts, ground truth, logs and metrics of the four testbed runs in Table 6.
+comparison, and the scripts, ground truth, logs and metrics of the four testbed runs in Table 5.
+
+**Table numbers.** This README follows the camera-ready (published) version of the paper. The submitted
+version had one more table, so code comments and older files may use the earlier numbers:
+submitted Table 3 = published Table 2 (ATT&CK proxies), 4 = 3 (schedules), 5 = 4 (robustness),
+6 = 5 (testbed runs).
 
 Identifying material (organisation, personnel, exact addressing, hosting-provider names,
 WireGuard keys, SSH key fingerprints, credentials) has been removed. One real routable address was replaced with the
@@ -14,13 +19,13 @@ No secrets are present; scripts read credentials from environment variables or t
 
 ```
 model/          Estate model, risk metric and migration scheduling (paper Sec. 6, Sec. 7.1)
-testbed/runs/   Table 6, runs 1-3: scripts, ground truth, outputs, metrics (see testbed/runs/README.md)
-phase4/         Table 6, run 4 (six-VM full stack)
+testbed/runs/   Table 5, runs 1-3: scripts, ground truth, outputs, metrics (see testbed/runs/README.md)
+phase4/         Table 5, run 4 (six-VM full stack)
   logs/         Zeek (conn/http/files), Suricata (eve), Wazuh alerts, response actions
   metrics/      Derived metric summary, event trace, results table
   methodology/  Numbered run scripts, detection rules, methodology notes
   ground_truth.jsonl, shuffle_executions.jsonl, shuffle_join_method.json, validation_summary.json
-testbed/        (other files) an additional multi-host emulation kit, not used for Table 6
+testbed/        (other files) an additional multi-host emulation kit, not used for Table 5
 SHA256SUMS.txt                   SHA-256 manifest of this release
 SHA256SUMS_original_evidence.txt SHA-256 manifest of the first release (kept unchanged, see below)
 ```
@@ -30,14 +35,16 @@ SHA256SUMS_original_evidence.txt SHA-256 manifest of the first release (kept unc
 | Paper element | Reproduce from |
 |---|---|
 | Sec. 6 estate model and risk metric, Eq. (1) | `model/estate_model.py` |
-| Table 4 and Fig. 2 (exact optimum, prerequisite-aware greedy, density greedy, gain-only, cost-only, roadmap order, 2,000 random schedules) | `model/schedule_compare.py` -> `model/schedule_results.json` |
+| Table 3 and Fig. 2 (exact optimum, prerequisite-aware greedy, density greedy, gain-only, cost-only, roadmap order, 2,000 random schedules) | `model/schedule_compare.py` -> `model/schedule_results.json` |
 | Sec. 7.1 reach figures (data store, enclave data) | `model/estate_model.py` (run as a script) |
-| Table 5 (100 perturbed variants, B = 3, 4, 5) and the feasibility check | `model/robustness.py` -> `model/robustness_results.json` (uses `model/sched_core.py`) |
+| Table 4, left (100 perturbed variants, B = 3, 4, 5) and the feasibility check | `model/robustness.py` -> `model/robustness_results.json` (uses `model/sched_core.py`) |
+| Table 4, right (50 random topologies), Sec. 7.1 other conditions, scale and runtime, and the failure analysis ("When the scheduler fails") | `model/extended_checks.py` -> `model/extended_results.json` (intermediate files `model/ext_*.json`) |
+| Fig. 2 drawing | `model/fig2_schedules.py` -> `model/fig2_schedules.png` |
 | Sec. 6.1 Monte Carlo error; Sec. 7.1 independent-sample check and transfer-exposure scenarios | `model/checks.py` -> `model/checks_results.json` |
-| Table 3 proxies and Table 6 run 1 (single host, 1/11 -> 8/11) | `testbed/runs/run1_single_host/` |
-| Table 6 run 2 (live agents, 150/150, 420/420) | `testbed/runs/run2_live_agents/` |
-| Table 6 run 3 (multi-VM, median 1.64 s) | `testbed/runs/run3_multi_vm/` |
-| Table 6 run 4 (six-VM, 90/90, 0/30 false alarms) | `phase4/logs/`, `phase4/ground_truth.jsonl`, `phase4/shuffle_executions.jsonl`, `phase4/metrics/` |
+| Table 2 proxies and Table 5 run 1 (single host, 1/11 -> 8/11) | `testbed/runs/run1_single_host/` |
+| Table 5 run 2 (live agents, 150/150, 420/420) | `testbed/runs/run2_live_agents/` |
+| Table 5 run 3 (multi-VM, median 1.64 s) | `testbed/runs/run3_multi_vm/` |
+| Table 5 run 4 (six-VM, 90/90, 0/30 false alarms) | `phase4/logs/`, `phase4/ground_truth.jsonl`, `phase4/shuffle_executions.jsonl`, `phase4/metrics/` |
 | Run 4 controller validation (90/90) | `phase4/validation_summary.json`, `phase4/logs/response-validation-invocations.jsonl`, `phase4/logs/response-actions.jsonl`, `phase4/methodology/13_validate_reversible_response.py` |
 | Run 4 detection rules | `phase4/methodology/phase4.rules` (Suricata), `phase4/methodology/phase4-rules.xml` (Wazuh) |
 
@@ -51,6 +58,8 @@ cd model
 python3 schedule_compare.py        # regenerates schedule_results.json (about 10 s)
 python3 estate_model.py            # baseline vs full-stack risk and reach
 python3 checks.py                  # Monte Carlo error, independent samples, transfer scenarios
+# extended checks (random topologies, scenarios, scale): see the usage note in extended_checks.py
+python3 fig2_schedules.py          # redraws Fig. 2
 # robustness study: see the usage note at the top of robustness.py (about 15 min)
 
 cd ../phase4
@@ -73,7 +82,10 @@ Runs 1-3: see `testbed/runs/README.md`.
   these markers, so the run tests the pipeline, not detection.
 - The Shuffle workflow did not store webhook event IDs. `15_finalize_phase4_archive.py` therefore
   matched the 90 completed Shuffle executions to the 90 Wazuh alerts in time order within the run
-  window (`shuffle_join_method.json`). Per-event Shuffle delays depend on this matching.
+  window (`shuffle_join_method.json`). Per-event Shuffle delays depend on this matching; because the alerts
+  arrived milliseconds apart, the camera-ready paper does not report them. It reports only counts and
+  aggregate times taken directly from `shuffle_executions.jsonl` (first start 1.5 s after the first Wazuh
+  alert, last completion 5.1 s after the last alert, run durations 3-8 s, median 5 s).
 - After the run, `13_validate_reversible_response.py` sent each of the 90 positive events to the
   response controller, which added and then removed a blocking rule for each: 90 accepted, 90 adds,
   90 removals (`validation_summary.json`). `metrics/metrics_summary.json` reports `response_add` and
@@ -113,4 +125,4 @@ exploratory version. The paper's results come from `model/schedule_compare.py`,
 
 ## License
 
-Released for peer review under the MIT License (see `LICENSE`).
+Released under the MIT License (see `LICENSE`).
