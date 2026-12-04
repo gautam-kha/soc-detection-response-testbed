@@ -80,6 +80,11 @@ Runs 1-3: see `testbed/runs/README.md`.
 - The 90 HTTP markers belong to three scenarios (authentication failure, lateral movement, data
   access); 30 benign controls were sent in the same run. The Wazuh and Suricata rules were written for
   these markers, so the run tests the pipeline, not detection.
+- `logs/wazuh-alerts.jsonl` also holds alerts from test events sent before the final run (in total 32, 31
+  and 31 alerts for rules 110301-110303 and 31 for rule 110304). `12_compute_metrics.py` counts only the event
+  IDs in `ground_truth.jsonl`, so these extra alerts do not enter the metrics. Rule 110304 is an informational
+  level-3 rule that logs each benign control; the false-positive count (0/30) refers to the scenario rules
+  110301-110303 (levels 8-10), and no control raised a Suricata alert or a Shuffle run.
 - The Shuffle workflow did not store webhook event IDs. `15_finalize_phase4_archive.py` therefore
   matched the 90 completed Shuffle executions to the 90 Wazuh alerts in time order within the run
   window (`shuffle_join_method.json`). Per-event Shuffle delays depend on this matching; because the alerts
